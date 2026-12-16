@@ -66,7 +66,7 @@ sequence). Within each topic's problem set, include at least **two
 scenario-based problems** — framed as a real workplace situation or an
 actual interview question, not just "compute X" — since these are the
 ones that carry over into interview prep. Mark those two with `.scenario-card`
-(a `.scenario-tag` badge reading "💼 Scenario" or "💼 Interview Prep") instead
+(a `.scenario-tag` badge reading "<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/briefcase.svg" width="16" height="16" align="center" alt=""> Scenario" or "<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/briefcase.svg" width="16" height="16" align="center" alt=""> Interview Prep") instead
 of `.task-card`, and combine `task-card debug-card` classes for any
 "Debug the Code" problem within the practice set (same pattern
 `exercises/` already uses for its one debug task). Every practice problem

@@ -21,7 +21,7 @@ for the reference implementation of that standard.
 All 33 chapters are complete, along with 4 written module exams and 4
 capstone reference implementations under [`capstones/`](capstones).
 
-🔗 **Live course site:** https://technaom.github.io/python-for-everyone/
+<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/link.svg" width="16" height="16" align="center" alt=""> **Live course site:** https://technaom.github.io/python-for-everyone/
 
 ## Contents
 
@@ -52,7 +52,7 @@ follows the same format:
    you at a real assistant to test your own prompt against.
 4. A full Points to Remember summary at the end
 5. An interactive fill-in-the-blank quiz — each blank has its own **Check**
-   button for instant ✅/❌ feedback, a live progress bar, no backend,
+   button for instant <img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-check.svg" width="16" height="16" align="center" alt="">/<img src="https://raw.githubusercontent.com/TechNaom/TechNaom/main/assets/icons/circle-x.svg" width="16" height="16" align="center" alt=""> feedback, a live progress bar, no backend,
    nothing leaves your browser
 6. Exercises, including at least one "Debug the Code" task
 7. A Practice Bank — a deeper, per-topic problem set (5-10 problems per
