@@ -12,13 +12,13 @@
 <link rel="stylesheet" href="../../../assets/style.css">
 </head>
 <body data-active-chapter="chapter-06">
-<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false">☰ Chapters</button>
+<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false"><span class="ico ico-menu" aria-hidden="true"></span> Chapters</button>
 <aside id="chapter-sidebar" class="sidebar" data-root="../../../" aria-label="Chapter navigation"></aside>
 <div class="sidebar-scrim" id="sidebar-scrim"></div>
 
 <header class="top-bar">
   <div class="page">
-    <a href="../../../index.html" class="brand">🐍 Python for Everyone</a>
+    <a href="../../../index.html" class="brand"><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone</a>
     <nav>
       <a href="../../../index.html">All Chapters</a>
       <a href="../../../docs/curriculum/index.html">Roadmap</a>
@@ -95,13 +95,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Phone number parser</h3>
     <p>Find <code>&#35; TODO 1.A</code>. Given <code>phone = "(555) 123-4567"</code>, use slicing to pull out just the area code <code>"555"</code>.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Slicing never crashes</h3>
     <p>Find <code>&#35; TODO 1.B</code>. Prove that <code>word[0:100]</code> on a short string doesn't crash, then explain in a comment why a plain index like <code>word[100]</code> would.</p>
   </div>
@@ -134,13 +134,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Filename validator</h3>
     <p>Find <code>&#35; TODO 2.A</code>. Given <code>filename = "server_log_2024.txt"</code>, check it with <code>.startswith()</code> and <code>.endswith()</code>.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Case-insensitive login check</h3>
     <p>Find <code>&#35; TODO 2.B</code>. Show that <code>"Manohar" == "manohar"</code> is <code>False</code>, but their <code>.lower()</code> versions match &mdash; and explain why that matters for login checks.</p>
   </div>
@@ -173,13 +173,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Receipt line</h3>
     <p>Find <code>&#35; TODO 3.A</code>. Given an item name, quantity, and price, print one receipt line with the line total formatted to 2 decimal places.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Old style vs. f-strings</h3>
     <p>Find <code>&#35; TODO 3.B</code>. Print the same sentence built with <code>+</code>/<code>str()</code> and then as an f-string, and explain in a comment why the f-string reads more clearly.</p>
   </div>
@@ -212,13 +212,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Log builder anti-pattern</h3>
     <p>Find <code>&#35; TODO 4.A</code>. Build a log string with <code>+=</code> in a loop, printing its id each time, then explain why this is a real performance problem at production scale.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Reassignment doesn't ripple</h3>
     <p>Find <code>&#35; TODO 4.B</code>. Given <code>a = "draft"</code>, <code>b = a</code>, then <code>a = "final"</code>, print both and explain why <code>b</code> still says <code>"draft"</code>.</p>
   </div>
@@ -251,13 +251,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>PIN validator</h3>
     <p>Find <code>&#35; TODO 5.A</code>. Given <code>pin = "4821"</code>, combine <code>.isdigit()</code> and <code>len()</code> to check it's a valid 4-digit PIN.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Why .isalnum() rejects underscores</h3>
     <p>Find <code>&#35; TODO 5.B</code>. Given <code>username = "user_2024"</code>, show <code>.isalnum()</code> is <code>False</code>, then build a custom check with a for-loop that also allows <code>"_"</code>.</p>
   </div>
@@ -290,13 +290,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Log line splitter</h3>
     <p>Find <code>&#35; TODO 6.A</code>. Given a pipe-delimited log line, use <code>.split("|")</code> and a for-loop to print each field.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Whole words vs. raw substrings</h3>
     <p>Find <code>&#35; TODO 6.B</code>. Count how many times <code>"the"</code> appears as a whole word vs. as a raw substring with <code>.count()</code>, and explain why they differ.</p>
   </div>
@@ -317,7 +317,7 @@
 
 <footer class="site-footer">
   <div class="page">
-    <span>🐍 Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
+    <span><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
     <span><a href="https://github.com/TechNaom/python-for-everyone">github.com/TechNaom/python-for-everyone</a></span>
     <span class="footer-brand-credit">Built by Manohar Papasani</span>
   </div>

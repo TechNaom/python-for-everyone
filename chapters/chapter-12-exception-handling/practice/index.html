@@ -12,13 +12,13 @@
 <link rel="stylesheet" href="../../../assets/style.css">
 </head>
 <body data-active-chapter="chapter-12">
-<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false">☰ Chapters</button>
+<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false"><span class="ico ico-menu" aria-hidden="true"></span> Chapters</button>
 <aside id="chapter-sidebar" class="sidebar" data-root="../../../" aria-label="Chapter navigation"></aside>
 <div class="sidebar-scrim" id="sidebar-scrim"></div>
 
 <header class="top-bar">
   <div class="page">
-    <a href="../../../index.html" class="brand">🐍 Python for Everyone</a>
+    <a href="../../../index.html" class="brand"><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone</a>
     <nav>
       <a href="../../../index.html">All Chapters</a>
       <a href="../../../docs/curriculum/index.html">Roadmap</a>
@@ -106,13 +106,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Validating form input</h3>
     <p>Find <code>&#35; TODO 1.A</code>. Write <code>parse_age_field(text)</code> for a signup form that must not crash just because someone typed letters into an age box.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>What if nothing goes wrong?</h3>
     <p>Find <code>&#35; TODO 1.B</code>. Write <code>explain_no_exception_case()</code>, explaining what happens if no exception is raised inside a <code>try</code> block at all.</p>
   </div>
@@ -145,13 +145,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Payment processing cleanup</h3>
     <p>Find <code>&#35; TODO 2.A</code>. Write <code>process_payment(amount)</code>, using <code>finally</code> to always run a cleanup step regardless of whether the payment succeeded.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3><code>else</code> vs. the end of <code>try</code></h3>
     <p>Find <code>&#35; TODO 2.B</code>. Write <code>explain_else_vs_try_tail()</code>, explaining the difference between putting code in <code>else</code> versus leaving it at the end of <code>try</code>.</p>
   </div>
@@ -184,13 +184,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>User-friendly error messages</h3>
     <p>Find <code>&#35; TODO 3.A</code>. Write <code>friendly_parse_error(text)</code>, turning a raw exception message into something a non-technical user could read.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3><code>str(e)</code> vs. the exception type name</h3>
     <p>Find <code>&#35; TODO 3.B</code>. Write <code>explain_str_e_value()</code>, explaining why <code>str(e)</code> is more useful to log than just the exception's type name alone.</p>
   </div>
@@ -223,13 +223,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Input validation gate</h3>
     <p>Find <code>&#35; TODO 4.A</code>. Write <code>validate_signup_age(age)</code> for a signup flow that must raise on invalid ages before any account gets created.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3><code>raise</code> vs. returning <code>None</code></h3>
     <p>Find <code>&#35; TODO 4.B</code>. Write <code>explain_raise_vs_none()</code>, explaining when you'd choose to raise an exception instead of silently returning <code>None</code>.</p>
   </div>
@@ -262,13 +262,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Domain-specific errors in a banking app</h3>
     <p>Find <code>&#35; TODO 5.A</code>. Write <code>transfer_funds(balance, amount)</code>, using <code>InsufficientFundsError</code> to make the failure self-documenting.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Why bother with custom exceptions?</h3>
     <p>Find <code>&#35; TODO 5.B</code>. Write <code>explain_custom_exception_value()</code>, explaining why teams define custom exception classes instead of always raising a generic exception.</p>
   </div>
@@ -301,13 +301,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Production-grade checkout validator</h3>
     <p>Find <code>&#35; TODO 6.A</code>. Write <code>validate_checkout(cart_total, payment_amount)</code>, combining a custom exception, <code>finally</code> logging, and a structured return value.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Why broad <code>except</code> is a code smell</h3>
     <p>Find <code>&#35; TODO 6.B</code>. Write <code>explain_broad_except_risk()</code>, explaining why catching <code>Exception</code> too broadly is considered a code smell in production code.</p>
   </div>
@@ -330,7 +330,7 @@
 
 <footer class="site-footer">
   <div class="page">
-    <span>🐍 Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
+    <span><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
     <span><a href="https://github.com/TechNaom/python-for-everyone">github.com/TechNaom/python-for-everyone</a></span>
     <span class="footer-brand-credit">Built by Manohar Papasani</span>
   </div>

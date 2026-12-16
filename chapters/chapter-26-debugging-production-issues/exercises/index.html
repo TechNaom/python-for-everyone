@@ -12,13 +12,13 @@
 <link rel="stylesheet" href="../../../assets/style.css">
 </head>
 <body data-active-chapter="chapter-26">
-<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false">☰ Chapters</button>
+<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false"><span class="ico ico-menu" aria-hidden="true"></span> Chapters</button>
 <aside id="chapter-sidebar" class="sidebar" data-root="../../../" aria-label="Chapter navigation"></aside>
 <div class="sidebar-scrim" id="sidebar-scrim"></div>
 
 <header class="top-bar">
   <div class="page">
-    <a href="../../../index.html" class="brand">🐍 Python for Everyone</a>
+    <a href="../../../index.html" class="brand"><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone</a>
     <nav>
       <a href="../../../index.html">All Chapters</a>
       <a href="../../../docs/curriculum/index.html">Roadmap</a>
@@ -85,7 +85,7 @@
   </div>
 
   <div class="debug-card">
-    <h3>🐞 Task 8 — Debug the Code</h3>
+    <h3><span class="ico ico-bug" aria-hidden="true"></span> Task 8 — Debug the Code</h3>
     <p>This is supposed to return 30 if the "timeout" key is missing, but its bare <code>except:</code> also hides a real typo in the config dict below (<code>"timeoout"</code>, not <code>"timeout"</code>). Fix the except clause so it only catches <code>KeyError</code>.</p>
     <div class="code-window">
       <div class="code-window-bar">
@@ -130,7 +130,7 @@ print("load_timeout result:", load_timeout(raw_config))</code></pre>
   </div>
 
   <div class="debug-card">
-    <h3>🐞 Task 14 — Debug the Code</h3>
+    <h3><span class="ico ico-bug" aria-hidden="true"></span> Task 14 — Debug the Code</h3>
     <p>This is supposed to return <code>items</code> in reverse order, but it uses <code>list.insert(0, x)</code> in a loop, which is O(n) per call. Fix it to use <code>.append()</code> followed by one <code>.reverse()</code> call instead.</p>
     <div class="code-window">
       <div class="code-window-bar">
@@ -154,7 +154,7 @@ print(reversed_list([1, 2, 3]))</code></pre>
   </div>
 
   <div class="debug-card">
-    <h3>🐞 Task 16 — Debug the Code</h3>
+    <h3><span class="ico ico-bug" aria-hidden="true"></span> Task 16 — Debug the Code</h3>
     <p><code>SharedCounter</code> uses a class-level <code>count = []</code>, which is shared by every instance instead of being per-instance. Fix it by creating <code>self.count = []</code> inside <code>__init__</code>.</p>
     <div class="code-window">
       <div class="code-window-bar">
@@ -192,7 +192,7 @@ print(a.count)</code></pre>
   </div>
 
   <div class="debug-card">
-    <h3>🐞 Task 20 — Debug the Code</h3>
+    <h3><span class="ico ico-bug" aria-hidden="true"></span> Task 20 — Debug the Code</h3>
     <p><code>get_page()</code> treats a 1-based <code>page_number</code> as if it were already a 0-based offset, silently dropping the first page's records. Fix it to convert with <code>(page_number - 1) * page_size</code>.</p>
     <div class="code-window">
       <div class="code-window-bar">
@@ -235,7 +235,7 @@ print(get_page(records, 1, 3))</code></pre>
   </div>
 
   <div class="debug-card">
-    <h3>🐞 Task 26 — Debug the Code</h3>
+    <h3><span class="ico ico-bug" aria-hidden="true"></span> Task 26 — Debug the Code</h3>
     <p><code>redact_password()</code> builds a redacted copy but returns the original <code>request</code> dict by mistake, leaking the password. Fix it to return <code>redacted</code> instead.</p>
     <div class="code-window">
       <div class="code-window-bar">
@@ -261,7 +261,7 @@ print(redact_password({"user": "sam", "password": "hunter2"}))</code></pre>
 
 <footer class="site-footer">
   <div class="page">
-    <span>🐍 Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
+    <span><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
     <span><a href="https://github.com/TechNaom/python-for-everyone">github.com/TechNaom/python-for-everyone</a></span>
     <span class="footer-brand-credit">Built by Manohar Papasani</span>
   </div>

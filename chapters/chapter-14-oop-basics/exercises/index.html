@@ -12,13 +12,13 @@
 <link rel="stylesheet" href="../../../assets/style.css">
 </head>
 <body data-active-chapter="chapter-14">
-<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false">☰ Chapters</button>
+<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false"><span class="ico ico-menu" aria-hidden="true"></span> Chapters</button>
 <aside id="chapter-sidebar" class="sidebar" data-root="../../../" aria-label="Chapter navigation"></aside>
 <div class="sidebar-scrim" id="sidebar-scrim"></div>
 
 <header class="top-bar">
   <div class="page">
-    <a href="../../../index.html" class="brand">🐍 Python for Everyone</a>
+    <a href="../../../index.html" class="brand"><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone</a>
     <nav>
       <a href="../../../index.html">All Chapters</a>
       <a href="../../../docs/curriculum/index.html">Roadmap</a>
@@ -79,7 +79,7 @@
   </div>
 
   <div class="debug-card">
-    <h3>🐞 Task 7 — Debug the Code</h3>
+    <h3><span class="ico ico-bug" aria-hidden="true"></span> Task 7 — Debug the Code</h3>
     <p>This <code>Timer</code> class's <code>tick</code> method is missing <code>self</code> as its first parameter, so calling <code>timer.tick()</code> raises a <code>TypeError</code>. Find and fix the method definition.</p>
     <div class="code-window">
       <div class="code-window-bar">
@@ -101,7 +101,7 @@ print(timer.seconds)</code></pre>
   </div>
 
   <div class="debug-card">
-    <h3>🐞 Task 8 — Debug the Code</h3>
+    <h3><span class="ico ico-bug" aria-hidden="true"></span> Task 8 — Debug the Code</h3>
     <p>This <code>Team</code> class declares <code>members = []</code> as a <strong>class attribute</strong>, so every <code>Team</code> object ends up sharing and mutating the exact same list. Find and fix it so each <code>Team</code> gets its own independent <code>members</code> list, set up inside <code>__init__</code>.</p>
     <div class="code-window">
       <div class="code-window-bar">
@@ -135,7 +135,7 @@ print(team2.name, "->", team2.members)</code></pre>
 
 <footer class="site-footer">
   <div class="page">
-    <span>🐍 Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
+    <span><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
     <span><a href="https://github.com/TechNaom/python-for-everyone">github.com/TechNaom/python-for-everyone</a></span>
     <span class="footer-brand-credit">Built by Manohar Papasani</span>
   </div>

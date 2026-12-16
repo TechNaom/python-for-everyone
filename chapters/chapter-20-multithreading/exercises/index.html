@@ -12,13 +12,13 @@
 <link rel="stylesheet" href="../../../assets/style.css">
 </head>
 <body data-active-chapter="chapter-20">
-<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false">☰ Chapters</button>
+<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false"><span class="ico ico-menu" aria-hidden="true"></span> Chapters</button>
 <aside id="chapter-sidebar" class="sidebar" data-root="../../../" aria-label="Chapter navigation"></aside>
 <div class="sidebar-scrim" id="sidebar-scrim"></div>
 
 <header class="top-bar">
   <div class="page">
-    <a href="../../../index.html" class="brand">🐍 Python for Everyone</a>
+    <a href="../../../index.html" class="brand"><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone</a>
     <nav>
       <a href="../../../index.html">All Chapters</a>
       <a href="../../../docs/curriculum/index.html">Roadmap</a>
@@ -81,7 +81,7 @@
   </div>
 
   <div class="debug-card">
-    <h3>🐞 Task 7 — Debug the Code</h3>
+    <h3><span class="ico ico-bug" aria-hidden="true"></span> Task 7 — Debug the Code</h3>
     <p>This is supposed to run three simulated downloads concurrently, but it calls <code>t.join()</code> immediately after <code>t.start()</code> inside the same loop, so each thread fully finishes before the next one even starts — running them one at a time instead of concurrently, defeating the entire point of threading. Find and fix it.</p>
     <div class="code-window">
       <div class="code-window-bar">
@@ -99,7 +99,7 @@ print(sorted(results))</code></pre>
   </div>
 
   <div class="debug-card">
-    <h3>🐞 Task 8 — Debug the Code</h3>
+    <h3><span class="ico ico-bug" aria-hidden="true"></span> Task 8 — Debug the Code</h3>
     <p>This is supposed to safely increment a shared counter across 4 threads, but it reads and writes the shared counter without ever using <code>total_lock</code>, so it's vulnerable to the same race condition as Task 3. Find and fix it.</p>
     <div class="code-window">
       <div class="code-window-bar">
@@ -124,7 +124,7 @@ print(sorted(results))</code></pre>
 
 <footer class="site-footer">
   <div class="page">
-    <span>🐍 Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
+    <span><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
     <span><a href="https://github.com/TechNaom/python-for-everyone">github.com/TechNaom/python-for-everyone</a></span>
     <span class="footer-brand-credit">Built by Manohar Papasani</span>
   </div>

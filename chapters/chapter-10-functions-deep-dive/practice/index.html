@@ -12,13 +12,13 @@
 <link rel="stylesheet" href="../../../assets/style.css">
 </head>
 <body data-active-chapter="chapter-10">
-<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false">☰ Chapters</button>
+<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false"><span class="ico ico-menu" aria-hidden="true"></span> Chapters</button>
 <aside id="chapter-sidebar" class="sidebar" data-root="../../../" aria-label="Chapter navigation"></aside>
 <div class="sidebar-scrim" id="sidebar-scrim"></div>
 
 <header class="top-bar">
   <div class="page">
-    <a href="../../../index.html" class="brand">🐍 Python for Everyone</a>
+    <a href="../../../index.html" class="brand"><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone</a>
     <nav>
       <a href="../../../index.html">All Chapters</a>
       <a href="../../../docs/curriculum/index.html">Roadmap</a>
@@ -98,13 +98,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Order total calculator</h3>
     <p>Find <code>&#35; TODO 1.A</code>. Write <code>calculate_total(price, quantity)</code> for a checkout flow.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Returning vs. printing</h3>
     <p>Find <code>&#35; TODO 1.B</code>. Compare a function that returns a value against one that only prints it, and explain in a comment why the second one gives back <code>None</code> when you try to store its result.</p>
   </div>
@@ -137,13 +137,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Configurable report header</h3>
     <p>Find <code>&#35; TODO 2.A</code>. Write <code>report_header(title, author="Unknown Author", year=2024)</code>.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>The mutable default trap</h3>
     <p>Find <code>&#35; TODO 2.B</code>. Build a visit tracker the safe way, and explain in a comment why mutable default arguments are dangerous in Python.</p>
   </div>
@@ -176,13 +176,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Flexible logger</h3>
     <p>Find <code>&#35; TODO 3.A</code>. Write <code>log_event(event_name, **details)</code>, a logger that accepts any extra named details.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>*args vs. **kwargs</h3>
     <p>Find <code>&#35; TODO 3.B</code>. Write <code>describe_call(*args, **kwargs)</code>, and explain in a comment the difference between <code>*args</code> and <code>**kwargs</code>.</p>
   </div>
@@ -215,13 +215,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Shared application counter</h3>
     <p>Find <code>&#35; TODO 4.A</code>. Track <code>active_users</code> across login/logout functions using <code>global</code>.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>global vs. nonlocal</h3>
     <p>Find <code>&#35; TODO 4.B</code>. Build a nested counter with <code>nonlocal</code>, and explain in a comment the difference between <code>global</code> and <code>nonlocal</code>.</p>
   </div>
@@ -254,13 +254,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Counting items in nested categories</h3>
     <p>Find <code>&#35; TODO 5.A</code>. Recursively total the numbers inside a nested list of category counts.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Why every recursive function needs a base case</h3>
     <p>Find <code>&#35; TODO 5.B</code>. Write a recursive <code>power_of(base, exponent)</code>, and explain in a comment what a base case is and why it's required.</p>
   </div>
@@ -293,13 +293,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Per-user rate limiter counter</h3>
     <p>Find <code>&#35; TODO 6.A</code>. Build a closure-based request counter that blocks requests once a limit is exceeded.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>What is a closure?</h3>
     <p>Find <code>&#35; TODO 6.B</code>. Write <code>make_adder(n)</code>, and explain in a comment what a closure is.</p>
   </div>
@@ -332,13 +332,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Timing-style instrumentation without a timer</h3>
     <p>Find <code>&#35; TODO 7.A</code>. Build <code>track_calls</code>, a decorator that logs a running call count for any function.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>What does a decorator do under the hood?</h3>
     <p>Find <code>&#35; TODO 7.B</code>. Write a decorator <code>ensure_positive</code>, and explain in a comment what a decorator does under the hood.</p>
   </div>
@@ -371,13 +371,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Production-style input sanitizer pipeline</h3>
     <p>Find <code>&#35; TODO 8.A</code>. Write <code>sanitize_signup_data(name, email, age=None, **extra)</code>, combining required params, a default, and <code>**kwargs</code>.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Combining a closure with a decorator</h3>
     <p>Find <code>&#35; TODO 8.B</code>. Build a closure-based running-average tracker, wrap it with a logging decorator, and explain in a comment how the two compose.</p>
   </div>
@@ -398,7 +398,7 @@
 
 <footer class="site-footer">
   <div class="page">
-    <span>🐍 Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
+    <span><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
     <span><a href="https://github.com/TechNaom/python-for-everyone">github.com/TechNaom/python-for-everyone</a></span>
     <span class="footer-brand-credit">Built by Manohar Papasani</span>
   </div>

@@ -12,13 +12,13 @@
 <link rel="stylesheet" href="../../../assets/style.css">
 </head>
 <body data-active-chapter="chapter-15">
-<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false">☰ Chapters</button>
+<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false"><span class="ico ico-menu" aria-hidden="true"></span> Chapters</button>
 <aside id="chapter-sidebar" class="sidebar" data-root="../../../" aria-label="Chapter navigation"></aside>
 <div class="sidebar-scrim" id="sidebar-scrim"></div>
 
 <header class="top-bar">
   <div class="page">
-    <a href="../../../index.html" class="brand">🐍 Python for Everyone</a>
+    <a href="../../../index.html" class="brand"><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone</a>
     <nav>
       <a href="../../../index.html">All Chapters</a>
       <a href="../../../docs/curriculum/index.html">Roadmap</a>
@@ -79,7 +79,7 @@
   </div>
 
   <div class="debug-card">
-    <h3>🐞 Task 7 — Debug the Code</h3>
+    <h3><span class="ico ico-bug" aria-hidden="true"></span> Task 7 — Debug the Code</h3>
     <p>This <code>Circle</code> class's <code>area</code> is meant to be a property, but it's missing the <code>@property</code> decorator — so <code>circle.area</code>, accessed like an attribute, raises a <code>TypeError</code> instead of returning the computed area. Find and fix it.</p>
     <div class="code-window">
       <div class="code-window-bar">
@@ -99,7 +99,7 @@ print(round(circle.area, 2))</code></pre>
   </div>
 
   <div class="debug-card">
-    <h3>🐞 Task 8 — Debug the Code</h3>
+    <h3><span class="ico ico-bug" aria-hidden="true"></span> Task 8 — Debug the Code</h3>
     <p>This <code>Account</code> class has a <code>balance</code> property and a matching <code>@balance.setter</code>, but the setter accepts any value at all — including negative numbers — defeating the entire point of wrapping <code>_balance</code> in a property. Find and fix the setter so it raises <code>ValueError</code> for any negative value instead of silently accepting it.</p>
     <div class="code-window">
       <div class="code-window-bar">
@@ -136,7 +136,7 @@ print(acct.balance)</code></pre>
 
 <footer class="site-footer">
   <div class="page">
-    <span>🐍 Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
+    <span><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
     <span><a href="https://github.com/TechNaom/python-for-everyone">github.com/TechNaom/python-for-everyone</a></span>
     <span class="footer-brand-credit">Built by Manohar Papasani</span>
   </div>

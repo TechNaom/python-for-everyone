@@ -12,13 +12,13 @@
 <link rel="stylesheet" href="../../../assets/style.css">
 </head>
 <body data-active-chapter="chapter-13">
-<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false">☰ Chapters</button>
+<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false"><span class="ico ico-menu" aria-hidden="true"></span> Chapters</button>
 <aside id="chapter-sidebar" class="sidebar" data-root="../../../" aria-label="Chapter navigation"></aside>
 <div class="sidebar-scrim" id="sidebar-scrim"></div>
 
 <header class="top-bar">
   <div class="page">
-    <a href="../../../index.html" class="brand">🐍 Python for Everyone</a>
+    <a href="../../../index.html" class="brand"><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone</a>
     <nav>
       <a href="../../../index.html">All Chapters</a>
       <a href="../../../docs/curriculum/index.html">Roadmap</a>
@@ -121,13 +121,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Loading a config file at startup</h3>
     <p>Find <code>&#35; TODO 1.A</code>. Write <code>load_startup_settings(filename)</code>, modeling how a real program reads its saved settings the moment it starts up.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3><code>.read()</code> vs. <code>.readlines()</code></h3>
     <p>Find <code>&#35; TODO 1.B</code>. Write <code>explain_read_vs_readlines()</code>, explaining the difference between the two.</p>
   </div>
@@ -160,13 +160,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Appending to a shared audit log</h3>
     <p>Find <code>&#35; TODO 2.A</code>. Write <code>record_audit_event(filename, username, action)</code> for a security log that must never lose a prior entry.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3><code>"w"</code> vs. <code>"a"</code> in production</h3>
     <p>Find <code>&#35; TODO 2.B</code>. Write <code>explain_w_vs_a_risk()</code>, explaining the real-world risk of mixing up the two.</p>
   </div>
@@ -199,13 +199,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>"It works on my machine"</h3>
     <p>Find <code>&#35; TODO 3.A</code>. Write <code>explain_relative_path_bug(cwd, script_folder)</code>, explaining why a relative path can fail depending on where a script is run from.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Why not always use absolute paths?</h3>
     <p>Find <code>&#35; TODO 3.B</code>. Write <code>explain_absolute_path_tradeoff()</code>, explaining why absolute paths aren't just "the safer default".</p>
   </div>
@@ -238,13 +238,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Importing a spreadsheet export</h3>
     <p>Find <code>&#35; TODO 4.A</code>. Write <code>find_expensive_products(filename, minimum_price)</code>, filtering an exported CSV by a price threshold.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Why not just <code>.split(",")</code>?</h3>
     <p>Find <code>&#35; TODO 4.B</code>. Write <code>explain_csv_module_value()</code>, explaining why production code uses the <code>csv</code> module instead of hand-splitting lines.</p>
   </div>
@@ -277,13 +277,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Defensive startup loader</h3>
     <p>Find <code>&#35; TODO 5.A</code>. Write <code>load_user_preferences(filename)</code> for an app that must never crash just because a settings file doesn't exist yet.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Check first, or just try it?</h3>
     <p>Find <code>&#35; TODO 5.B</code>. Write <code>explain_check_first_vs_try_it()</code>, explaining why Python code usually prefers catching <code>FileNotFoundError</code> over checking existence first.</p>
   </div>
@@ -316,13 +316,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Nightly batch report job</h3>
     <p>Find <code>&#35; TODO 6.A</code>. Write <code>run_nightly_report(log_filename, report_filename)</code>, combining defensive reading, log processing, and a CSV export into one real batch-job pattern.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>The production file-processing pattern</h3>
     <p>Find <code>&#35; TODO 6.B</code>. Write <code>explain_production_file_pattern()</code>, describing the overall pattern real production code uses for file and CSV processing.</p>
   </div>
@@ -346,7 +346,7 @@
 
 <footer class="site-footer">
   <div class="page">
-    <span>🐍 Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
+    <span><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
     <span><a href="https://github.com/TechNaom/python-for-everyone">github.com/TechNaom/python-for-everyone</a></span>
     <span class="footer-brand-credit">Built by Manohar Papasani</span>
   </div>

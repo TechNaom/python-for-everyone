@@ -25,7 +25,7 @@
 
   function buildSidebarHtml(root, activeChapter) {
     const modules = window.PFE_MODULES || [];
-    let html = `<a href="${root}index.html" class="sidebar-brand">🐍 Python for Everyone</a>`;
+    let html = `<a href="${root}index.html" class="sidebar-brand"><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone</a>`;
     html += `<span class="sidebar-subtitle">Free &amp; interactive, chapter by chapter</span>`;
 
     modules.forEach((mod, index) => {
@@ -52,7 +52,7 @@
       });
       html += `</ul>`;
       if (mod.examPath) {
-        html += `<a class="sidebar-exam-link" href="https://github.com/TechNaom/python-for-everyone/blob/main/${mod.examPath}">📝 Module Written Exam</a>`;
+        html += `<a class="sidebar-exam-link" href="https://github.com/TechNaom/python-for-everyone/blob/main/${mod.examPath}"><span class="ico ico-notebook-pen" aria-hidden="true"></span> Module Written Exam</a>`;
       }
       html += `</details>`;
     });

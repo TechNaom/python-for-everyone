@@ -12,13 +12,13 @@
 <link rel="stylesheet" href="../../../assets/style.css">
 </head>
 <body data-active-chapter="chapter-18">
-<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false">☰ Chapters</button>
+<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false"><span class="ico ico-menu" aria-hidden="true"></span> Chapters</button>
 <aside id="chapter-sidebar" class="sidebar" data-root="../../../" aria-label="Chapter navigation"></aside>
 <div class="sidebar-scrim" id="sidebar-scrim"></div>
 
 <header class="top-bar">
   <div class="page">
-    <a href="../../../index.html" class="brand">🐍 Python for Everyone</a>
+    <a href="../../../index.html" class="brand"><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone</a>
     <nav>
       <a href="../../../index.html">All Chapters</a>
       <a href="../../../docs/curriculum/index.html">Roadmap</a>
@@ -79,7 +79,7 @@
   </div>
 
   <div class="debug-card">
-    <h3>🐞 Task 7 — Debug the Code</h3>
+    <h3><span class="ico ico-bug" aria-hidden="true"></span> Task 7 — Debug the Code</h3>
     <p>This pattern is supposed to match a literal price like <code>"$19.99"</code>, but it forgot to escape the dot, so <code>"$19x99"</code> (with an <code>x</code> instead of a period) matches too, which is wrong — an unescaped <code>.</code> means "any character," not a literal period. Find and fix it.</p>
     <div class="code-window">
       <div class="code-window-bar">
@@ -95,7 +95,7 @@ for s in test_strings:
   </div>
 
   <div class="debug-card">
-    <h3>🐞 Task 8 — Debug the Code</h3>
+    <h3><span class="ico ico-bug" aria-hidden="true"></span> Task 8 — Debug the Code</h3>
     <p>This pattern is meant to match the standalone word <code>"cat"</code> using a word-boundary anchor, but the pattern string was written without the <code>r</code> prefix, so Python's own string-escaping rules silently turn <code>\b</code> into a backspace character instead of the word-boundary anchor — meaning it never matches anything at all. Find and fix it.</p>
     <div class="code-window">
       <div class="code-window-bar">
@@ -117,7 +117,7 @@ print(re.findall(word_pattern, text))</code></pre>
 
 <footer class="site-footer">
   <div class="page">
-    <span>🐍 Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
+    <span><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
     <span><a href="https://github.com/TechNaom/python-for-everyone">github.com/TechNaom/python-for-everyone</a></span>
     <span class="footer-brand-credit">Built by Manohar Papasani</span>
   </div>

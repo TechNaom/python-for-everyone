@@ -12,13 +12,13 @@
 <link rel="stylesheet" href="../../../assets/style.css">
 </head>
 <body data-active-chapter="chapter-17">
-<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false">☰ Chapters</button>
+<button id="sidebar-toggle" class="sidebar-toggle" aria-label="Toggle chapter list" aria-expanded="false"><span class="ico ico-menu" aria-hidden="true"></span> Chapters</button>
 <aside id="chapter-sidebar" class="sidebar" data-root="../../../" aria-label="Chapter navigation"></aside>
 <div class="sidebar-scrim" id="sidebar-scrim"></div>
 
 <header class="top-bar">
   <div class="page">
-    <a href="../../../index.html" class="brand">🐍 Python for Everyone</a>
+    <a href="../../../index.html" class="brand"><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone</a>
     <nav>
       <a href="../../../index.html">All Chapters</a>
       <a href="../../../docs/curriculum/index.html">Roadmap</a>
@@ -99,13 +99,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>A paginated API client walking pages by hand</h3>
     <p>Find <code>&#35; TODO 1.A</code>. Write a <code>PageWalker</code> iterator that walks through a list of pages one at a time via the iterator protocol.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Iterable vs. iterator</h3>
     <p>Find <code>&#35; TODO 1.B</code>. Write <code>explain_iterable_vs_iterator()</code>, explaining what makes an object "iterable" versus an "iterator," and how a <code>for</code> loop uses that distinction.</p>
   </div>
@@ -138,13 +138,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Streaming sensor readings one at a time</h3>
     <p>Find <code>&#35; TODO 2.A</code>. Write a generator function that lazily filters sensor readings above a threshold.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3><code>yield</code> vs. <code>return</code></h3>
     <p>Find <code>&#35; TODO 2.B</code>. Write <code>explain_yield_vs_return()</code>, explaining the difference between a function using <code>return</code> and a generator function using <code>yield</code>.</p>
   </div>
@@ -177,13 +177,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Checking a huge log file for one matching line without loading it all</h3>
     <p>Find <code>&#35; TODO 3.A</code>. Use <code>any()</code> with a generator expression to check for a matching line.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Why choose a generator expression?</h3>
     <p>Find <code>&#35; TODO 3.B</code>. Write <code>explain_genexpr_memory_benefit()</code>, explaining why you'd choose a generator expression over a list comprehension.</p>
   </div>
@@ -216,13 +216,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>Guaranteeing a lock is always released</h3>
     <p>Find <code>&#35; TODO 4.A</code>. Write a <code>SimpleLock</code> context manager guaranteeing release, even if the code inside raises.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>What problem does <code>with</code> solve?</h3>
     <p>Find <code>&#35; TODO 4.B</code>. Write <code>explain_with_protocol_purpose()</code>, explaining what problem the <code>with</code> statement and context-manager protocol solve.</p>
   </div>
@@ -255,13 +255,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>A reusable timing context manager for performance checks</h3>
     <p>Find <code>&#35; TODO 5.A</code>. Write a <code>StepTracker</code> context manager counting completed steps.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>The context-manager lifecycle, step by step</h3>
     <p>Find <code>&#35; TODO 5.B</code>. Write <code>explain_context_manager_lifecycle()</code>, explaining exactly what Python does when it executes a <code>with SomeClass() as x:</code> block.</p>
   </div>
@@ -294,13 +294,13 @@
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Scenario</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Scenario</span>
     <h3>A log-processing pipeline combining everything</h3>
     <p>Find <code>&#35; TODO 6.A</code>. Combine a context manager and a generator function to filter error lines from a simulated log.</p>
   </div>
 
   <div class="scenario-card">
-    <span class="scenario-tag">💼 Interview Prep</span>
+    <span class="scenario-tag"><span class="ico ico-briefcase" aria-hidden="true"></span> Interview Prep</span>
     <h3>Where these three tools show up together</h3>
     <p>Find <code>&#35; TODO 6.B</code>. Write <code>explain_bringing_together()</code>, describing a real production system where generators, iterators, and context managers all show up together.</p>
   </div>
@@ -321,7 +321,7 @@
 
 <footer class="site-footer">
   <div class="page">
-    <span>🐍 Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
+    <span><span class="ico ico-terminal" aria-hidden="true"></span> Python for Everyone &mdash; free &amp; open source, MIT licensed.</span>
     <span><a href="https://github.com/TechNaom/python-for-everyone">github.com/TechNaom/python-for-everyone</a></span>
     <span class="footer-brand-credit">Built by Manohar Papasani</span>
   </div>
