@@ -150,3 +150,9 @@ notes.
 
 MIT — see [`LICENSE`](LICENSE). Free to use for your own learning, classroom,
 or study group.
+
+## Follow me
+
+- Website: https://manoharpapasani.pages.dev
+- LinkedIn: https://www.linkedin.com/in/manohar-papasani-b89916aa/
+- GitHub: https://github.com/TechNaom
