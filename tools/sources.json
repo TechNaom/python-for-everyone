@@ -1,0 +1,684 @@
+{
+ "links": {
+  "postmortem": [
+   "https://sre.google/sre-book/postmortem-culture/",
+   "Postmortem Culture",
+   "Postmortem Culture: Learning from Failure",
+   "Google, SRE Book"
+  ],
+  "readme": [
+   "https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/about-readmes",
+   "README",
+   "About README files",
+   "GitHub documentation"
+  ],
+  "tut": [
+   "https://docs.python.org/3/tutorial/index.html",
+   "The Python Tutorial",
+   "The Python Tutorial",
+   "Python"
+  ],
+  "tutintro": [
+   "https://docs.python.org/3/tutorial/introduction.html",
+   "An Informal Introduction to Python",
+   "An Informal Introduction to Python",
+   "Python"
+  ],
+  "input": [
+   "https://docs.python.org/3/tutorial/inputoutput.html",
+   "Input and Output",
+   "Input and Output",
+   "Python"
+  ],
+  "pep8": [
+   "https://peps.python.org/pep-0008/",
+   "Style Guide for Python Code",
+   "PEP 8: Style Guide for Python Code",
+   "Python"
+  ],
+  "stdtypes": [
+   "https://docs.python.org/3/library/stdtypes.html",
+   "Built-in Types",
+   "Built-in Types",
+   "Python"
+  ],
+  "expr": [
+   "https://docs.python.org/3/reference/expressions.html",
+   "Expressions",
+   "Expressions, and which operator comes first",
+   "Python"
+  ],
+  "ctrl": [
+   "https://docs.python.org/3/tutorial/controlflow.html",
+   "More Control Flow Tools",
+   "More Control Flow Tools",
+   "Python"
+  ],
+  "ds": [
+   "https://docs.python.org/3/tutorial/datastructures.html",
+   "Data Structures",
+   "Data Structures",
+   "Python"
+  ],
+  "copy": [
+   "https://docs.python.org/3/library/copy.html",
+   "copy",
+   "copy: shallow and deep copies",
+   "Python"
+  ],
+  "functional": [
+   "https://docs.python.org/3/howto/functional.html",
+   "Functional programming guide",
+   "Functional programming guide",
+   "Python"
+  ],
+  "sorting": [
+   "https://docs.python.org/3/howto/sorting.html",
+   "Sorting",
+   "Sorting Techniques",
+   "Python"
+  ],
+  "modules": [
+   "https://docs.python.org/3/tutorial/modules.html",
+   "Modules",
+   "Modules",
+   "Python"
+  ],
+  "stdlib": [
+   "https://docs.python.org/3/library/index.html",
+   "The Python Standard Library",
+   "The Python Standard Library",
+   "Python"
+  ],
+  "errors": [
+   "https://docs.python.org/3/tutorial/errors.html",
+   "Errors and Exceptions",
+   "Errors and Exceptions",
+   "Python"
+  ],
+  "csv": [
+   "https://docs.python.org/3/library/csv.html",
+   "CSV File Reading and Writing",
+   "csv: CSV files",
+   "Python"
+  ],
+  "pathlib": [
+   "https://docs.python.org/3/library/pathlib.html",
+   "Object-oriented filesystem paths",
+   "pathlib: paths",
+   "Python"
+  ],
+  "classes": [
+   "https://docs.python.org/3/tutorial/classes.html",
+   "Classes",
+   "Classes",
+   "Python"
+  ],
+  "datamodel": [
+   "https://docs.python.org/3/reference/datamodel.html",
+   "Data model",
+   "Data model: all the special methods",
+   "Python"
+  ],
+  "descr": [
+   "https://docs.python.org/3/howto/descriptor.html",
+   "Descriptor",
+   "Descriptor Guide: how property works inside",
+   "Python"
+  ],
+  "ctx": [
+   "https://docs.python.org/3/library/contextlib.html",
+   "contextlib",
+   "contextlib: tools for with",
+   "Python"
+  ],
+  "rehow": [
+   "https://docs.python.org/3/howto/regex.html",
+   "Regular expression guide",
+   "Regular expression guide",
+   "Python"
+  ],
+  "re": [
+   "https://docs.python.org/3/library/re.html",
+   "Regular expression operations",
+   "re: Regular expression operations",
+   "Python"
+  ],
+  "json": [
+   "https://docs.python.org/3/library/json.html",
+   "JSON encoder and decoder",
+   "json: JSON encoder and decoder",
+   "Python"
+  ],
+  "requests": [
+   "https://requests.readthedocs.io/en/latest/user/quickstart/",
+   "Quickstart",
+   "Requests: Quickstart",
+   "Requests"
+  ],
+  "threading": [
+   "https://docs.python.org/3/library/threading.html",
+   "Thread-based parallelism",
+   "threading: Thread-based parallelism",
+   "Python"
+  ],
+  "futures": [
+   "https://docs.python.org/3/library/concurrent.futures.html",
+   "Launching parallel tasks",
+   "concurrent.futures: Launching parallel tasks",
+   "Python"
+  ],
+  "sqlinj": [
+   "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+   "SQL Injection Prevention",
+   "SQL Injection Prevention Cheat Sheet",
+   "OWASP"
+  ],
+  "pymongo": [
+   "https://www.mongodb.com/docs/languages/python/pymongo-driver/current/",
+   "PyMongo",
+   "PyMongo documentation",
+   "MongoDB"
+  ],
+  "flaskq": [
+   "https://flask.palletsprojects.com/en/stable/quickstart/",
+   "Quickstart",
+   "Flask: Quickstart",
+   "Flask"
+  ],
+  "fastapi": [
+   "https://fastapi.tiangolo.com/tutorial/",
+   "Tutorial",
+   "FastAPI: Tutorial",
+   "FastAPI"
+  ],
+  "numpy": [
+   "https://numpy.org/doc/stable/user/absolute_beginners.html",
+   "absolute basics for beginners",
+   "NumPy: the absolute basics for beginners",
+   "NumPy"
+  ],
+  "npbroad": [
+   "https://numpy.org/doc/stable/user/basics.broadcasting.html",
+   "Broadcasting",
+   "NumPy: Broadcasting",
+   "NumPy"
+  ],
+  "pandas": [
+   "https://pandas.pydata.org/docs/user_guide/10min.html",
+   "10 minutes to pandas",
+   "10 minutes to pandas",
+   "pandas"
+  ],
+  "pdgroup": [
+   "https://pandas.pydata.org/docs/user_guide/groupby.html",
+   "split-apply-combine",
+   "Group by: split, apply, combine",
+   "pandas"
+  ],
+  "gc": [
+   "https://docs.python.org/3/library/gc.html",
+   "Garbage Collector interface",
+   "gc: Garbage Collector interface",
+   "Python"
+  ],
+  "tracem": [
+   "https://docs.python.org/3/library/tracemalloc.html",
+   "Trace memory allocations",
+   "tracemalloc: Trace memory allocations",
+   "Python"
+  ],
+  "pyfaq": [
+   "https://docs.python.org/3/faq/programming.html",
+   "Programming FAQ",
+   "Programming FAQ",
+   "Python"
+  ],
+  "pdb": [
+   "https://docs.python.org/3/library/pdb.html",
+   "The Python Debugger",
+   "pdb: The Python Debugger",
+   "Python"
+  ],
+  "profile": [
+   "https://docs.python.org/3/library/profiling.html",
+   "profiling",
+   "profiling: Where does the time go?",
+   "Python"
+  ],
+  "pytest": [
+   "https://docs.pytest.org/en/stable/getting-started.html",
+   "Get Started",
+   "pytest: Get Started",
+   "pytest"
+  ],
+  "mockpy": [
+   "https://docs.python.org/3/library/unittest.mock.html",
+   "mock object library",
+   "unittest.mock: mock object library",
+   "Python"
+  ],
+  "progit": [
+   "https://git-scm.com/book/en/v2",
+   "Book",
+   "Pro Git, a free book",
+   "Chacon and Straub"
+  ],
+  "gitbranch": [
+   "https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell",
+   "Branches in a Nutshell",
+   "Pro Git: Branches in a Nutshell",
+   "Chacon and Straub"
+  ],
+  "ghflow": [
+   "https://docs.github.com/en/get-started/using-github/github-flow",
+   "GitHub flow",
+   "GitHub flow",
+   "GitHub"
+  ],
+  "ghpr": [
+   "https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews",
+   "pull request reviews",
+   "About pull request reviews",
+   "GitHub"
+  ],
+  "ghpy": [
+   "https://docs.github.com/en/actions/tutorials/build-and-test-code/python",
+   "Python",
+   "Building and testing Python",
+   "GitHub"
+  ],
+  "ghprot": [
+   "https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches",
+   "protected branches",
+   "About protected branches",
+   "GitHub"
+  ],
+  "venv": [
+   "https://docs.python.org/3/library/venv.html",
+   "Creation of virtual environments",
+   "venv: Creation of virtual environments",
+   "Python"
+  ],
+  "loghow": [
+   "https://docs.python.org/3/howto/logging.html",
+   "Logging guide",
+   "Logging guide",
+   "Python"
+  ],
+  "argp": [
+   "https://docs.python.org/3/howto/argparse.html",
+   "Argparse Tutorial",
+   "Argparse Tutorial",
+   "Python"
+  ],
+  "pkg": [
+   "https://packaging.python.org/en/latest/tutorials/packaging-projects/",
+   "Packaging Python Projects",
+   "Packaging Python Projects",
+   "Python Packaging Authority"
+  ],
+  "bigo": [
+   "https://docs.python.org/3/faq/design.html",
+   "Design",
+   "Design and History FAQ",
+   "Python"
+  ]
+ },
+ "lessons": {
+  "01": [
+   [
+    "tutintro",
+    "The first steps, from the people who make Python."
+   ],
+   [
+    "input",
+    "More about showing and reading."
+   ]
+  ],
+  "02": [
+   [
+    "stdtypes",
+    "All the kinds of values."
+   ],
+   [
+    "pep8",
+    "How to choose good names."
+   ]
+  ],
+  "03": [
+   [
+    "expr",
+    "Which operator comes first."
+   ],
+   [
+    "stdtypes",
+    "What each operator does."
+   ]
+  ],
+  "04": [
+   [
+    "ctrl",
+    "if, elif and else, with examples."
+   ],
+   [
+    "pep8",
+    "Four spaces, and why."
+   ]
+  ],
+  "05": [
+   [
+    "ctrl",
+    "for, range, break and continue."
+   ],
+   [
+    "functional",
+    "How loops work inside."
+   ]
+  ],
+  "06": [
+   [
+    "stdtypes",
+    "All the methods of a text."
+   ],
+   [
+    "input",
+    "f-strings, with examples."
+   ]
+  ],
+  "07": [
+   [
+    "ds",
+    "Lists and tuples."
+   ],
+   [
+    "copy",
+    "A real copy, also of lists in lists."
+   ]
+  ],
+  "08": [
+   [
+    "ds",
+    "Dictionaries and sets."
+   ],
+   [
+    "stdtypes",
+    "Every method of a dictionary."
+   ]
+  ],
+  "09": [
+   [
+    "ds",
+    "Comprehensions, step by step."
+   ],
+   [
+    "functional",
+    "map, filter and lambda."
+   ],
+   [
+    "sorting",
+    "Sorting with key."
+   ]
+  ],
+  "10": [
+   [
+    "ctrl",
+    "Functions, from simple to deep."
+   ],
+   [
+    "functional",
+    "Functions that give back functions."
+   ]
+  ],
+  "11": [
+   [
+    "modules",
+    "How modules and packages work."
+   ],
+   [
+    "stdlib",
+    "Everything that is already there."
+   ]
+  ],
+  "12": [
+   [
+    "errors",
+    "try, except, else, finally and raise."
+   ],
+   [
+    "pyfaq",
+    "Questions that many people ask."
+   ]
+  ],
+  "13": [
+   [
+    "input",
+    "Reading and writing files."
+   ],
+   [
+    "csv",
+    "The guide to csv."
+   ],
+   [
+    "pathlib",
+    "Paths that work on every computer."
+   ]
+  ],
+  "14": [
+   [
+    "classes",
+    "Classes, slowly explained."
+   ],
+   [
+    "datamodel",
+    "All the methods with two lines."
+   ]
+  ],
+  "15": [
+   [
+    "classes",
+    "Private names, and what they mean."
+   ],
+   [
+    "descr",
+    "How property works inside."
+   ]
+  ],
+  "16": [
+   [
+    "classes",
+    "Inheritance."
+   ],
+   [
+    "datamodel",
+    "What happens when a method is called."
+   ]
+  ],
+  "17": [
+   [
+    "functional",
+    "Iterators and generators."
+   ],
+   [
+    "ctx",
+    "Build your own with."
+   ]
+  ],
+  "18": [
+   [
+    "rehow",
+    "A gentle introduction."
+   ],
+   [
+    "re",
+    "Every sign of the little language."
+   ]
+  ],
+  "19": [
+   [
+    "requests",
+    "The first requests."
+   ],
+   [
+    "json",
+    "From JSON to Python and back."
+   ]
+  ],
+  "20": [
+   [
+    "threading",
+    "Threads and locks."
+   ],
+   [
+    "futures",
+    "The easier way, with a pool."
+   ]
+  ],
+  "21": [
+   [
+    "sqlinj",
+    "How to keep strange input out."
+   ],
+   [
+    "pymongo",
+    "The guide for MongoDB."
+   ]
+  ],
+  "22": [
+   [
+    "flaskq",
+    "The first pages with Flask."
+   ],
+   [
+    "fastapi",
+    "The first interface with FastAPI."
+   ]
+  ],
+  "23": [
+   [
+    "numpy",
+    "The basics, with pictures."
+   ],
+   [
+    "npbroad",
+    "How different shapes fit together."
+   ]
+  ],
+  "24": [
+   [
+    "pandas",
+    "A short tour."
+   ],
+   [
+    "pdgroup",
+    "Everything about groups."
+   ]
+  ],
+  "25": [
+   [
+    "gc",
+    "The one who tidies up."
+   ],
+   [
+    "tracem",
+    "Where the memory goes."
+   ],
+   [
+    "pyfaq",
+    "Also: the box that is made only once."
+   ]
+  ],
+  "26": [
+   [
+    "pdb",
+    "Stop the program and look inside."
+   ],
+   [
+    "profile",
+    "Where the time goes."
+   ],
+   [
+    "postmortem",
+    "How good teams learn from a mistake."
+   ]
+  ],
+  "27": [
+   [
+    "pytest",
+    "The first test in two minutes."
+   ],
+   [
+    "mockpy",
+    "Stand-ins for a test."
+   ]
+  ],
+  "28": [
+   [
+    "progit",
+    "The whole book, free to read."
+   ],
+   [
+    "gitbranch",
+    "Branches, with pictures."
+   ]
+  ],
+  "29": [
+   [
+    "ghflow",
+    "The way of a change."
+   ],
+   [
+    "ghpr",
+    "How a review works."
+   ]
+  ],
+  "30": [
+   [
+    "ghpy",
+    "A ready example for Python."
+   ],
+   [
+    "ghprot",
+    "How to close the door of main."
+   ]
+  ],
+  "31": [
+   [
+    "venv",
+    "A cupboard for each project."
+   ],
+   [
+    "loghow",
+    "When to use which level."
+   ],
+   [
+    "argp",
+    "The first own command."
+   ],
+   [
+    "pkg",
+    "From a folder to a package."
+   ]
+  ],
+  "32": [
+   [
+    "readme",
+    "What belongs at the front."
+   ],
+   [
+    "pkg",
+    "So that others can install it."
+   ]
+  ],
+  "33": [
+   [
+    "bigo",
+    "How lists and dictionaries work inside, and why they are fast."
+   ],
+   [
+    "tut",
+    "A good way to repeat everything once more."
+   ]
+  ]
+ }
+}

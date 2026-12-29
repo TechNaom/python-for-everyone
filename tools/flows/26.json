@@ -1,0 +1,117 @@
+{
+ "page": "chapters/chapter-26-debugging-production-issues/lesson.html",
+ "after": {
+  "crashes-exceptions": [
+   {
+    "flow": {
+     "title": "Read the error from below",
+     "stops": [
+      {
+       "art": "no",
+       "name": "A red text",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "star",
+       "name": "The last line",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "map",
+       "name": "Which line?",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "photo",
+       "name": "Look inside",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "yes",
+       "name": "Repair + test",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "20 red lines",
+       "say": "Twenty red lines. Don't be afraid!"
+      },
+      {
+       "at": 1,
+       "card": "KeyError: 'price'",
+       "say": "Begin with the last one. It says what happened: 'price' is missing."
+      },
+      {
+       "at": 2,
+       "card": "shop.py, line 12",
+       "say": "Just above it stands where: shop.py, line 12."
+      },
+      {
+       "at": 3,
+       "card": "{'Price': 10}",
+       "say": "Look what is really in there. Oh, it is written with a big P!"
+      },
+      {
+       "at": 4,
+       "card": "One test more",
+       "say": "Repair it, and write a test, so that it never comes back."
+      }
+     ]
+    }
+   }
+  ],
+  "performance": [
+   {
+    "pick": {
+     "q": "The program is slow. What do you do first?",
+     "options": [
+      "Rewrite everything",
+      "Measure where the time goes"
+     ],
+     "right": 1,
+     "yes": "Yes. We nearly always guess wrong.",
+     "no": "Which part, exactly?"
+    }
+   }
+  ],
+  "concurrency-deadlocks": [
+   {
+    "pick": {
+     "q": "A has the fork and wants the knife. B has the knife and wants the fork. What happens?",
+     "options": [
+      "Both eat",
+      "Both wait forever"
+     ],
+     "right": 1,
+     "yes": "Yes. So all take the things in the same order.",
+     "no": "Who will give way?"
+    }
+   }
+  ]
+ }
+}

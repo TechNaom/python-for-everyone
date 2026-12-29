@@ -1,0 +1,137 @@
+{
+ "page": "chapters/chapter-07-lists-tuples/lesson.html",
+ "after": {
+  "copying-lists": [
+   {
+    "flow": {
+     "title": "Two names, one list",
+     "stops": [
+      {
+       "art": "star",
+       "name": "a",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "star",
+       "name": "b = a",
+       "col": 0,
+       "lane": 1
+      },
+      {
+       "art": "box",
+       "name": "One list",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "box",
+       "name": "A real copy",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "star",
+       "name": "c = a.copy()",
+       "col": 2,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       4,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "[tea, milk]",
+       "say": "a is a list: tea and milk."
+      },
+      {
+       "at": 2,
+       "card": "[tea, milk]",
+       "say": "The list lies here. a only points to it."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "b = a does not make a second list. b points to the same one!",
+       "lit": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "If b adds sugar, a has sugar too. Surprise!",
+       "lit": [
+        0,
+        1,
+        2
+       ]
+      },
+      {
+       "at": 3,
+       "card": "[tea, milk]",
+       "say": "Do you want your own? Then .copy() makes a real second one."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "Now c can do what it likes, and a stays as it was.",
+       "lit": [
+        4,
+        3
+       ]
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "list-methods": [
+   {
+    "pick": {
+     "q": "[\"tea\", \"milk\"].append(\"sugar\"): where does the sugar go?",
+     "options": [
+      "To the front",
+      "To the end"
+     ],
+     "right": 1,
+     "yes": "Yes. Like in a queue, at the back.",
+     "no": "Where do you go when you join a queue?"
+    }
+   }
+  ],
+  "tuples": [
+   {
+    "pick": {
+     "q": "The days of the week never change. List or tuple?",
+     "options": [
+      "List",
+      "Tuple"
+     ],
+     "right": 1,
+     "yes": "Yes. Then nobody can change them by mistake.",
+     "no": "Should somebody be able to delete the Monday?"
+    }
+   }
+  ]
+ }
+}

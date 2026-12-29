@@ -1,0 +1,127 @@
+{
+ "page": "chapters/chapter-22-web-apis-flask-fastapi/lesson.html",
+ "after": {
+  "what-is-a-web-framework": [
+   {
+    "flow": {
+     "title": "What happens when you open a page",
+     "stops": [
+      {
+       "art": "computer",
+       "name": "The browser",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "mail",
+       "name": "GET /menu",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "@app.get(\"/menu\")",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "book",
+       "name": "Your function",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "The answer",
+       "col": 2,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       0
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "/menu",
+       "say": "Somebody opens /menu."
+      },
+      {
+       "at": 1,
+       "card": "GET /menu",
+       "say": "The browser sends a question."
+      },
+      {
+       "at": 2,
+       "card": "GET /menu",
+       "say": "The framework looks: which function belongs to /menu?"
+      },
+      {
+       "at": 3,
+       "card": "menu()",
+       "say": "It calls your function."
+      },
+      {
+       "at": 4,
+       "card": "tea, milk",
+       "say": "That gives something back."
+      },
+      {
+       "at": 0,
+       "card": "tea, milk",
+       "say": "And the person sees the menu. You wrote only the function."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "fastapi-pydantic": [
+   {
+    "pick": {
+     "q": "Somebody sends price: \"cheap\". It should be a number. Who notices?",
+     "options": [
+      "Pydantic, right at the door",
+      "Nobody"
+     ],
+     "right": 0,
+     "yes": "Yes. It checks before your function begins.",
+     "no": "What did you write in the model?"
+    }
+   }
+  ],
+  "flask-vs-fastapi": [
+   {
+    "pick": {
+     "q": "You build an interface for other programs, with checks. What fits well?",
+     "options": [
+      "FastAPI",
+      "A picture"
+     ],
+     "right": 0,
+     "yes": "Yes. Flask is good too, but there you do the checks yourself.",
+     "no": "Can a program use a picture?"
+    }
+   }
+  ]
+ }
+}

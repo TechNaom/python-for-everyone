@@ -1,0 +1,117 @@
+{
+ "page": "chapters/chapter-17-generators-iterators-context-managers/lesson.html",
+ "after": {
+  "generator-functions": [
+   {
+    "flow": {
+     "title": "One at a time, please",
+     "stops": [
+      {
+       "art": "gear",
+       "name": "The generator",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "person",
+       "name": "next()",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "box",
+       "name": "yield 1",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "clock",
+       "name": "It waits",
+       "col": 1,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "A million numbers",
+       "say": "A million numbers. All at once would fill the whole kitchen."
+      },
+      {
+       "at": 1,
+       "card": "One, please",
+       "say": "So you ask for only one."
+      },
+      {
+       "at": 2,
+       "card": "1",
+       "say": "yield hands you the 1."
+      },
+      {
+       "at": 3,
+       "card": "Pause",
+       "say": "And then it stops and remembers where it was."
+      },
+      {
+       "at": 1,
+       "card": "The next one",
+       "say": "You ask again."
+      },
+      {
+       "at": 2,
+       "card": "2",
+       "say": "And it goes on from there: 2. There is never more than one in the kitchen."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "iterables-vs-iterators": [
+   {
+    "pick": {
+     "q": "A book and a bookmark. Which one knows where you are?",
+     "options": [
+      "The book",
+      "The bookmark"
+     ],
+     "right": 1,
+     "yes": "Yes. The iterator is the bookmark.",
+     "no": "Does the book know which page you are on?"
+    }
+   }
+  ],
+  "context-managers-with": [
+   {
+    "pick": {
+     "q": "with ... : what happens at the end, even if there is an error?",
+     "options": [
+      "Nothing",
+      "It tidies up"
+     ],
+     "right": 1,
+     "yes": "Yes. That is what with is for.",
+     "no": "Think of the file that closes by itself."
+    }
+   }
+  ]
+ }
+}

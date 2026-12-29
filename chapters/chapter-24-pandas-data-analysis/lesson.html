@@ -317,6 +317,9 @@ print("Total revenue:", df["revenue"].sum())</textarea>
   <div class="subtopic" id="inspecting-data">
     <span class="subtopic-label">Sub-topic 3 of 6</span>
     <h2>3. Inspecting data</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You get a new table. What do you do first?", "options": ["Calculate at once", "df.head() and df.info()"], "right": 1, "yes": "Yes. First look, then calculate.", "no": "Do you know yet what is in it?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -699,6 +702,9 @@ df.iloc[1, 1]: 950</code></pre>
   <div class="subtopic" id="columns-missing-data">
     <span class="subtopic-label">Sub-topic 5 of 6</span>
     <h2>5. Adding columns &amp; handling missing data</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "In 3 of 100 rows the price is missing. You just write 0. Good?", "options": ["Yes", "No, then the average is wrong"], "right": 1, "yes": "Yes. First think about why it is missing.", "no": "Were they given away for nothing?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -874,6 +880,9 @@ df.fillna({'region': 'Unknown', 'revenue': 0}):
   <div class="subtopic" id="grouping-aggregation">
     <span class="subtopic-label">Sub-topic 6 of 6</span>
     <h2>6. Grouping, aggregation &amp; sorting</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Split, count, put together", "stops": [{"art": "page", "name": "All sales", "col": 0, "lane": 0}, {"art": "house", "name": "Pune", "col": 1, "lane": 0}, {"art": "house", "name": "Delhi", "col": 1, "lane": 1}, {"art": "chip", "name": "Add up", "col": 2, "lane": 0}, {"art": "book", "name": "A small table", "col": 3, "lane": 0}], "links": [[0, 1], [0, 2], [1, 3], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "1,000 rows", "say": "A thousand sales in one long table."}, {"at": 1, "card": "The Pune rows", "say": "groupby(\"city\") makes a pile for each city. Here Pune."}, {"at": null, "card": "", "say": "And here Delhi.", "lit": [0, 2]}, {"at": 3, "card": "sum()", "say": "Each pile is added up."}, {"at": 4, "card": "Pune 700, Delhi 300", "say": "And out comes a small table that you can read at once."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -1030,6 +1039,17 @@ df.sort_values('revenue', ascending=False):
       <li>Every pandas column is a NumPy array underneath &mdash; the vectorized, no-explicit-loop instincts from Chapter 23 carry forward directly into every method this chapter covered.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://pandas.pydata.org/docs/user_guide/10min.html">10 minutes to pandas</a> <span>pandas</span><br>A short tour.</li>
+    <li><a href="https://pandas.pydata.org/docs/user_guide/groupby.html">Group by: split, apply, combine</a> <span>pandas</span><br>Everything about groups.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

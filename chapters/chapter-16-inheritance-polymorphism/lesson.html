@@ -62,6 +62,9 @@
   <div class="subtopic" id="basic-inheritance">
     <span class="subtopic-label">Sub-topic 1 of 6</span>
     <h2>1. Basic inheritance</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "class Dog(Animal): what does the dog get for free?", "options": ["Nothing", "All that an animal can do"], "right": 1, "yes": "Yes. You write only what is new.", "no": "What stands in the brackets?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -255,6 +258,9 @@ print(car.describe())</textarea>
   <div class="subtopic" id="super-init">
     <span class="subtopic-label">Sub-topic 2 of 6</span>
     <h2>2. <code>super().__init__()</code></h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You build a second floor. Do you need the first one?", "options": ["Yes", "No"], "right": 0, "yes": "Yes. super().__init__() builds the ground floor first.", "no": "Where should it stand?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -571,6 +577,9 @@ print(bike.describe())</textarea>
   <div class="subtopic" id="polymorphism">
     <span class="subtopic-label">Sub-topic 4 of 6</span>
     <h2>4. Polymorphism</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "One word, different answers", "stops": [{"art": "person", "name": "speak()!", "col": 0, "lane": 0}, {"art": "dog", "name": "Dog", "col": 1, "lane": 0}, {"art": "cat", "name": "Cat", "col": 1, "lane": 1}, {"art": "page", "name": "The list", "col": 2, "lane": 0}], "links": [[0, 1], [0, 2], [1, 3], [2, 3]], "steps": [{"at": 0, "card": "speak()", "say": "You say to all animals the same word: speak!"}, {"at": 1, "card": "speak()", "say": "The dog knows its own way."}, {"at": 3, "card": "Woof", "say": "Woof."}, {"at": null, "card": "", "say": "The cat does the same word in its way: meow.", "lit": [0, 2, 3]}, {"at": null, "card": "", "say": "You don't have to ask who it is. A new animal? The loop stays as it is.", "lit": [0, 1, 2, 3]}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -1026,6 +1035,17 @@ Tesla Model 3 is a generic vehicle. It's a car that runs on electricity.
       <li>Polymorphism is why long <code>if/elif</code> type-checking chains disappear from real codebases — but a very deep inheritance hierarchy is a real smell; composition is sometimes the better fit.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.python.org/3/tutorial/classes.html">Classes</a> <span>Python</span><br>Inheritance.</li>
+    <li><a href="https://docs.python.org/3/reference/datamodel.html">Data model: all the special methods</a> <span>Python</span><br>What happens when a method is called.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

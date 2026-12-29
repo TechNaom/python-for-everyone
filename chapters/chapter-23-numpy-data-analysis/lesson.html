@@ -260,6 +260,9 @@ print("a.shape:", a.shape, "a.dtype:", a.dtype, "a.ndim:", a.ndim)</textarea>
   <div class="subtopic" id="indexing-masking">
     <span class="subtopic-label">Sub-topic 3 of 6</span>
     <h2>3. Indexing, slicing &amp; boolean masking</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Only the big ones, please", "stops": [{"art": "box", "name": "[5, 12, 8, 20]", "col": 0, "lane": 0}, {"art": "question", "name": "> 10", "col": 1, "lane": 0}, {"art": "chip", "name": "F T F T", "col": 2, "lane": 0}, {"art": "cup", "name": "[12, 20]", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "5, 12, 8, 20", "say": "Four numbers in a NumPy array."}, {"at": 1, "card": "> 10 ?", "say": "You ask all of them at once: are you more than 10?"}, {"at": 2, "card": "F, T, F, T", "say": "The answer is a row of no and yes. This is called a mask."}, {"at": 3, "card": "12, 20", "say": "Put the mask on, and only the yes ones are left. No loop!"}]}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -410,6 +413,9 @@ arr[arr > 5]: [8 9 7]</code></pre>
   <div class="subtopic" id="vectorized-broadcasting">
     <span class="subtopic-label">Sub-topic 4 of 6</span>
     <h2>4. Vectorized math &amp; broadcasting</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "np.array([1, 2, 3]) * 10. What comes out?", "options": ["[10, 20, 30]", "The list ten times"], "right": 0, "yes": "Yes. Each number is multiplied. A normal list would be repeated.", "no": "That would happen with a normal list."}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -544,6 +550,9 @@ except ValueError as e:
   <div class="subtopic" id="aggregates-axis">
     <span class="subtopic-label">Sub-topic 5 of 6</span>
     <h2>5. Aggregate functions &amp; the <code>axis=</code> parameter</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "In a table of shops (rows) and days (columns): sum(axis=0) adds ...", "options": ["down, for each day", "across, for each shop"], "right": 0, "yes": "Yes. axis=0 goes down the rows.", "no": "axis=1 does that. 0 goes down."}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -788,6 +797,17 @@ np.hstack([a1, a2]): [1 2 3 4]</code></pre>
       <li>NumPy underlies nearly every other Python data tool &mdash; the array-shape and broadcasting habits from this chapter carry forward directly into pandas (Chapter 24) and beyond.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://numpy.org/doc/stable/user/absolute_beginners.html">NumPy: the absolute basics for beginners</a> <span>NumPy</span><br>The basics, with pictures.</li>
+    <li><a href="https://numpy.org/doc/stable/user/basics.broadcasting.html">NumPy: Broadcasting</a> <span>NumPy</span><br>How different shapes fit together.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

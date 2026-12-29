@@ -66,6 +66,9 @@
   <div class="subtopic" id="crashes-exceptions">
     <span class="subtopic-label">Category 1 of 8</span>
     <h2>1. Crashes &amp; Exceptions</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Read the error from below", "stops": [{"art": "no", "name": "A red text", "col": 0, "lane": 0}, {"art": "star", "name": "The last line", "col": 1, "lane": 0}, {"art": "map", "name": "Which line?", "col": 2, "lane": 0}, {"art": "photo", "name": "Look inside", "col": 3, "lane": 0}, {"art": "yes", "name": "Repair + test", "col": 4, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "20 red lines", "say": "Twenty red lines. Don't be afraid!"}, {"at": 1, "card": "KeyError: 'price'", "say": "Begin with the last one. It says what happened: 'price' is missing."}, {"at": 2, "card": "shop.py, line 12", "say": "Just above it stands where: shop.py, line 12."}, {"at": 3, "card": "{'Price': 10}", "say": "Look what is really in there. Oh, it is written with a big P!"}, {"at": 4, "card": "One test more", "say": "Repair it, and write a test, so that it never comes back."}]}</script></figure>
+<!-- /moving pictures -->
     <p>
       Ten real crash patterns, each one traceable to a specific
       earlier chapter's feature. Every traceback below is the actual,
@@ -550,6 +553,9 @@ json.decoder.JSONDecodeError: Expecting value: line 1 column 1 (char 0)</code></
   <div class="subtopic" id="performance">
     <span class="subtopic-label">Category 2 of 8</span>
     <h2>2. Performance</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The program is slow. What do you do first?", "options": ["Rewrite everything", "Measure where the time goes"], "right": 1, "yes": "Yes. We nearly always guess wrong.", "no": "Which part, exactly?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Ten real performance patterns &mdash; each one a "before" and
       "after" version of the same logic, both actually timed with
@@ -1819,6 +1825,9 @@ weakref-based registry holding: 1 sessions</code></pre>
   <div class="subtopic" id="concurrency-deadlocks">
     <span class="subtopic-label">Category 4 of 8</span>
     <h2>4. Concurrency &amp; Deadlocks</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "A has the fork and wants the knife. B has the knife and wants the fork. What happens?", "options": ["Both eat", "Both wait forever"], "right": 1, "yes": "Yes. So all take the things in the same order.", "no": "Who will give way?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Chapter 20 introduced threading as a way to overlap I/O-bound work.
       This category is about what goes wrong once multiple threads touch
@@ -4944,6 +4953,18 @@ Order ord-1 for customer cust-9: $750 - failed
       <li>This chapter is a catalog, not a narrative &mdash; all 8 categories (Crashes &amp; Exceptions, Performance, Memory Leaks, Concurrency &amp; Deadlocks, Data Corruption, Deployment &amp; Environment, Database &amp; API Failures, Logging &amp; Observability) are meant to be jumped into individually, whenever a symptom in front of you matches one of these 80 patterns.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.python.org/3/library/pdb.html">pdb: The Python Debugger</a> <span>Python</span><br>Stop the program and look inside.</li>
+    <li><a href="https://docs.python.org/3/library/profiling.html">profiling: Where does the time go?</a> <span>Python</span><br>Where the time goes.</li>
+    <li><a href="https://sre.google/sre-book/postmortem-culture/">Postmortem Culture: Learning from Failure</a> <span>Google, SRE Book</span><br>How good teams learn from a mistake.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

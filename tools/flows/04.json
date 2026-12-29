@@ -1,0 +1,132 @@
+{
+ "page": "chapters/chapter-04-control-flow/lesson.html",
+ "after": {
+  "elif": [
+   {
+    "flow": {
+     "title": "Only one door opens",
+     "stops": [
+      {
+       "art": "person",
+       "name": "75 points",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "90 or more?",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "70 or more?",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "50 or more?",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "star",
+       "name": "A",
+       "col": 1,
+       "lane": 1
+      },
+      {
+       "art": "trophy",
+       "name": "B",
+       "col": 2,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       1,
+       4
+      ],
+      [
+       2,
+       5
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "75",
+       "say": "You have 75 points."
+      },
+      {
+       "at": 1,
+       "card": "75",
+       "say": "90 or more? No. So on to the next question."
+      },
+      {
+       "at": 2,
+       "card": "75",
+       "say": "70 or more? Yes!"
+      },
+      {
+       "at": 5,
+       "card": "B",
+       "say": "You get a B."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "The question after that is not even asked any more.",
+       "lit": [
+        3
+       ]
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "if-else": [
+   {
+    "pick": {
+     "q": "if it rains: umbrella, else: hat. It rains. What do you take?",
+     "options": [
+      "Umbrella",
+      "Hat",
+      "Both"
+     ],
+     "right": 0,
+     "yes": "Yes. Always exactly one of the two.",
+     "no": "With else there is never both."
+    }
+   }
+  ],
+  "simple-if": [
+   {
+    "pick": {
+     "q": "What tells Python which lines belong to the if?",
+     "options": [
+      "The space at the front",
+      "The colour"
+     ],
+     "right": 0,
+     "yes": "Yes. Four spaces in, and it belongs to it.",
+     "no": "Colours are only in your editor."
+    }
+   }
+  ]
+ }
+}

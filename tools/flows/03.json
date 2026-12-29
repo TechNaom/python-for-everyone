@@ -1,0 +1,107 @@
+{
+ "page": "chapters/chapter-03-operators/lesson.html",
+ "after": {
+  "arithmetic": [
+   {
+    "flow": {
+     "title": "Share 17 sweets among 5 children",
+     "stops": [
+      {
+       "art": "box",
+       "name": "17 sweets",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "person",
+       "name": "5 children",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "star",
+       "name": "17 // 5",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "cup",
+       "name": "17 % 5",
+       "col": 2,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "17",
+       "say": "You have 17 sweets."
+      },
+      {
+       "at": 1,
+       "card": "17 for 5",
+       "say": "Five children. How many for each?"
+      },
+      {
+       "at": 2,
+       "card": "3 each",
+       "say": "// gives the whole ones: 3 for each child."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "And % gives what is left over: 2. Those are for you!",
+       "lit": [
+        1,
+        3
+       ]
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "relational-logical": [
+   {
+    "pick": {
+     "q": "You may go in with a ticket and if you are over 12. You are 15 and have no ticket.",
+     "options": [
+      "Go in",
+      "Stay outside"
+     ],
+     "right": 1,
+     "yes": "Yes. With \"and\" both must be true.",
+     "no": "Look at the little word \"and\"."
+    }
+   }
+  ],
+  "special": [
+   {
+    "pick": {
+     "q": "What does = do, and what does == do?",
+     "options": [
+      "The same",
+      "= puts in, == asks"
+     ],
+     "right": 1,
+     "yes": "Yes. x = 5 puts it into the box. x == 5 asks: is it 5?",
+     "no": "Why would there be two of them?"
+    }
+   }
+  ]
+ }
+}

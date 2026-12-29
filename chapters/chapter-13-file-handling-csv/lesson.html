@@ -62,6 +62,9 @@
   <div class="subtopic" id="opening-files">
     <span class="subtopic-label">Sub-topic 1 of 6</span>
     <h2>1. Opening &amp; reading files</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Read a file, and close it again", "stops": [{"art": "page", "name": "sales.csv", "col": 0, "lane": 0}, {"art": "lock", "name": "with open(...)", "col": 1, "lane": 0}, {"art": "gear", "name": "Line by line", "col": 2, "lane": 0}, {"art": "coin", "name": "Add it up", "col": 3, "lane": 0}, {"art": "house", "name": "Closed", "col": 4, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "3 lines", "say": "There is a file with three lines."}, {"at": 1, "card": "3 lines", "say": "with open() opens the door."}, {"at": 2, "card": "tea,10", "say": "You take line after line."}, {"at": 3, "card": "10 + 20 + 15", "say": "And add up the prices."}, {"at": 4, "card": "45", "say": "At the end the door closes by itself. Nobody can forget it."}]}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -241,6 +244,9 @@ Number of tasks: 3</code></pre>
   <div class="subtopic" id="writing-files">
     <span class="subtopic-label">Sub-topic 2 of 6</span>
     <h2>2. Writing to files</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You open your diary with \"w\". What happens to the old pages?", "options": ["They stay", "They are gone"], "right": 1, "yes": "Yes, at once! With \"a\" you write at the end.", "no": "w stands for write, from the start."}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -754,6 +760,9 @@ Gadget,2
   <div class="subtopic" id="file-exceptions">
     <span class="subtopic-label">Sub-topic 5 of 6</span>
     <h2>5. Handling file-related exceptions</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The file is not there. Should your program just stop?", "options": ["Yes", "No, say it and offer something"], "right": 1, "yes": "Yes. FileNotFoundError is easy to catch.", "no": "What does the user see then?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -1063,6 +1072,18 @@ Invalid API key,1
       <li>Real file and CSV processing combines all of this: defensive exception handling around reading, plain Python for processing, and the <code>csv</code> module for output — always inside <code>with</code> to prevent file-handle leaks.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.python.org/3/tutorial/inputoutput.html">Input and Output</a> <span>Python</span><br>Reading and writing files.</li>
+    <li><a href="https://docs.python.org/3/library/csv.html">csv: CSV files</a> <span>Python</span><br>The guide to csv.</li>
+    <li><a href="https://docs.python.org/3/library/pathlib.html">pathlib: paths</a> <span>Python</span><br>Paths that work on every computer.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

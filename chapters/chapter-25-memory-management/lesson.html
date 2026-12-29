@@ -66,6 +66,9 @@
   <div class="subtopic" id="how-python-manages-memory">
     <span class="subtopic-label">Sub-topic 1 of 6</span>
     <h2>1. How Python manages memory &amp; reference counting</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Who still needs this list?", "stops": [{"art": "star", "name": "a = [1, 2]", "col": 0, "lane": 0}, {"art": "box", "name": "The list: 1", "col": 1, "lane": 0}, {"art": "star", "name": "b = a: 2", "col": 2, "lane": 0}, {"art": "gear", "name": "del a, del b", "col": 2, "lane": 1}, {"art": "cloud", "name": "0: gone", "col": 1, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4]], "steps": [{"at": 0, "card": "[1, 2]", "say": "You make a list. a points to it."}, {"at": 1, "card": "Counter: 1", "say": "Python keeps a counter: one name points here."}, {"at": 2, "card": "Counter: 2", "say": "b = a. Now there are two."}, {"at": 3, "card": "Counter: 1, 0", "say": "You take both names away. The counter falls to 0."}, {"at": 4, "card": "Room is free", "say": "Nobody needs it any more, so Python clears it away."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -361,6 +364,9 @@ gc.get_threshold(): (700, 10, 10)</code></pre>
   <div class="subtopic" id="mutable-default-argument">
     <span class="subtopic-label">Sub-topic 3 of 6</span>
     <h2>3. The mutable default argument gotcha</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "def add(x, box=[]): you call it twice, with 1 and with 2. What is in the box after that?", "options": ["[2]", "[1, 2]"], "right": 1, "yes": "Yes! The box is made only once. Take None and build a new one inside.", "no": "When is this box made?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -863,6 +869,9 @@ current: 3212940 peak: 3213162</code></pre>
   <div class="subtopic" id="generators-memory">
     <span class="subtopic-label">Sub-topic 6 of 6</span>
     <h2>6. Generators as the memory-efficient alternative</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "A file with ten million lines. How do you read it?", "options": ["All at once", "Line by line"], "right": 1, "yes": "Yes. Then there is only one line in memory.", "no": "Does it all fit on the table?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -983,6 +992,18 @@ Generator version -- current: 408 bytes, peak: 408 bytes</code></pre>
       <li>Chapter 17's generators are the concrete, measured memory-efficient alternative to materializing a full list &mdash; vastly less memory for one-pass, in-order processing, at the cost of single-use, forward-only iteration.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.python.org/3/library/gc.html">gc: Garbage Collector interface</a> <span>Python</span><br>The one who tidies up.</li>
+    <li><a href="https://docs.python.org/3/library/tracemalloc.html">tracemalloc: Trace memory allocations</a> <span>Python</span><br>Where the memory goes.</li>
+    <li><a href="https://docs.python.org/3/faq/programming.html">Programming FAQ</a> <span>Python</span><br>Also: the box that is made only once.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

@@ -1,0 +1,118 @@
+{
+ "page": "chapters/chapter-01-first-program/lesson.html",
+ "after": {
+  "what-is-a-program": [
+   {
+    "pick": {
+     "q": "You write a recipe: 1. boil water, 2. put tea in, 3. pour. Is that already like a program?",
+     "options": [
+      "Yes",
+      "No, a program is secret writing"
+     ],
+     "right": 0,
+     "yes": "Yes. Small steps, one after the other. That is all.",
+     "no": "Is it really secret? Look at the steps."
+    }
+   }
+  ],
+  "input": [
+   {
+    "flow": {
+     "title": "A name goes on a trip",
+     "stops": [
+      {
+       "art": "person",
+       "name": "You type",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "mail",
+       "name": "input()",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "box",
+       "name": "A box: name",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "print()",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "computer",
+       "name": "The screen",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Asha",
+       "say": "The program asks for your name. You type: Asha."
+      },
+      {
+       "at": 1,
+       "card": "\"Asha\"",
+       "say": "input() takes what you typed."
+      },
+      {
+       "at": 2,
+       "card": "\"Asha\"",
+       "say": "It goes into a box. On the box stands: name."
+      },
+      {
+       "at": 3,
+       "card": "Hello, Asha!",
+       "say": "print() opens the box and puts the name into the sentence."
+      },
+      {
+       "at": 4,
+       "card": "Hello, Asha!",
+       "say": "And there it is on the screen."
+      }
+     ]
+    }
+   }
+  ],
+  "variables": [
+   {
+    "pick": {
+     "q": "name = \"Asha\", and one line later name = \"Ravi\". What is in the box now?",
+     "options": [
+      "Asha",
+      "Ravi",
+      "Both"
+     ],
+     "right": 1,
+     "yes": "Yes. The new one takes the place of the old one.",
+     "no": "How many things fit into this box?"
+    }
+   }
+  ]
+ }
+}

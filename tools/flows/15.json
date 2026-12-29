@@ -1,0 +1,107 @@
+{
+ "page": "chapters/chapter-15-oop-deeper/lesson.html",
+ "after": {
+  "property-setters": [
+   {
+    "flow": {
+     "title": "A guard at the money box",
+     "stops": [
+      {
+       "art": "person",
+       "name": "balance = -50",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "lock",
+       "name": "The setter",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "yes",
+       "name": "Put it in",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "no",
+       "name": "ValueError",
+       "col": 2,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "-50",
+       "say": "Somebody wants to set the money to minus 50."
+      },
+      {
+       "at": 1,
+       "card": "-50",
+       "say": "It looks like a normal =. But a guard looks at it first."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "80 would be fine and would go in.",
+       "lit": [
+        1,
+        2
+       ]
+      },
+      {
+       "at": 3,
+       "card": "Not below zero!",
+       "say": "Minus 50 is not. The box stays right."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "encapsulation-privacy": [
+   {
+    "pick": {
+     "q": "_balance with a line in front. What does it say?",
+     "options": [
+      "You can't get in",
+      "Please don't touch"
+     ],
+     "right": 1,
+     "yes": "Yes. It is a sign, not a lock.",
+     "no": "Python trusts you. It is only asking."
+    }
+   }
+  ],
+  "static-methods": [
+   {
+    "pick": {
+     "q": "A small helper in the class needs neither self nor the class. What is it?",
+     "options": [
+      "@staticmethod",
+      "__init__"
+     ],
+     "right": 0,
+     "yes": "Yes. It only lives there because it belongs there.",
+     "no": "__init__ builds something and needs self."
+    }
+   }
+  ]
+ }
+}

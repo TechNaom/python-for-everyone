@@ -1,0 +1,112 @@
+{
+ "page": "chapters/chapter-21-databases/lesson.html",
+ "after": {
+  "sql-injection": [
+   {
+    "flow": {
+     "title": "A name that wants to be a command",
+     "stops": [
+      {
+       "art": "person",
+       "name": "\"'; DROP TABLE\"",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "no",
+       "name": "Stuck into the text",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "lock",
+       "name": "As a value: %s",
+       "col": 1,
+       "lane": 1
+      },
+      {
+       "art": "house",
+       "name": "The database",
+       "col": 2,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "'; DROP TABLE users",
+       "say": "Somebody types a very strange name."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "If you stick it into the SQL text, the database reads it as a command. And the table is gone.",
+       "lit": [
+        0,
+        1,
+        3
+       ]
+      },
+      {
+       "at": 2,
+       "card": "The name as a value",
+       "say": "So give it separately: execute(sql, (name,))."
+      },
+      {
+       "at": 3,
+       "card": "Only a strange name",
+       "say": "Now it is only a name. A silly one, but it does no harm."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "what-is-a-connection": [
+   {
+    "pick": {
+     "q": "You opened a connection to the database. What do you do at the end?",
+     "options": [
+      "Close it",
+      "Leave it open"
+     ],
+     "right": 0,
+     "yes": "Yes. There are only so many lines.",
+     "no": "And if a thousand people do that?"
+    }
+   }
+  ],
+  "cloud-connections": [
+   {
+    "pick": {
+     "q": "Where does the password of the database belong?",
+     "options": [
+      "Into the code",
+      "Outside the code, in the environment"
+     ],
+     "right": 1,
+     "yes": "Yes. Code gets copied, a password must not.",
+     "no": "Who can read your code on GitHub?"
+    }
+   }
+  ]
+ }
+}

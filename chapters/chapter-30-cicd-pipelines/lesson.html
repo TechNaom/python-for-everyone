@@ -66,6 +66,9 @@
   <div class="subtopic" id="why-cicd-matters">
     <span class="subtopic-label">Sub-topic 1 of 6</span>
     <h2>1. Why CI/CD matters</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "The machine that checks everything", "stops": [{"art": "person", "name": "git push", "col": 0, "lane": 0}, {"art": "gear", "name": "A fresh computer", "col": 1, "lane": 0}, {"art": "chip", "name": "Tests run", "col": 2, "lane": 0}, {"art": "yes", "name": "All green", "col": 3, "lane": 0}, {"art": "no", "name": "Red: stop", "col": 3, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [2, 4]], "steps": [{"at": 0, "card": "Your code", "say": "You push your code."}, {"at": 1, "card": "Your code", "say": "At once a fresh computer wakes up. It has nothing from your desk."}, {"at": 2, "card": "24 tests", "say": "It runs all the tests by itself."}, {"at": null, "card": "", "say": "One is red? Then nothing goes on, and you get a message.", "lit": [2, 4]}, {"at": 3, "card": "24 of 24", "say": "All green. Now it may go to the others."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -440,6 +443,9 @@ Found 1 error.
   <div class="subtopic" id="matrix-and-caching">
     <span class="subtopic-label">Sub-topic 4 of 6</span>
     <h2>4. Workflow matrix and caching</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Your program should run with Python 3.13, 3.14 and 3.15. Who tests that?", "options": ["You, three times by hand", "The matrix, all at the same time"], "right": 1, "yes": "Yes. One line in the file, three computers.", "no": "After every change?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -571,6 +577,9 @@ one, not the sum of all three.</code></pre>
   <div class="subtopic" id="status-checks-branch-protection">
     <span class="subtopic-label">Sub-topic 5 of 6</span>
     <h2>5. Status checks and branch protection</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "A test is red, and you are in a hurry. May it still go into main?", "options": ["Yes, just this once", "No, the door is closed"], "right": 1, "yes": "Yes. Just for such days there is a rule.", "no": "\"Just this once\" is how it always begins."}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -859,6 +868,17 @@ security-scan         /
       <li>Real pipelines extend beyond tests to type checking, security scanning, build artifacts, and deployment, with <code>needs</code> gating later stages on earlier ones succeeding &mdash; Continuous Delivery automates up to a human release click; Continuous Deployment removes even that.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.github.com/en/actions/tutorials/build-and-test-code/python">Building and testing Python</a> <span>GitHub</span><br>A ready example for Python.</li>
+    <li><a href="https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-protected-branches/about-protected-branches">About protected branches</a> <span>GitHub</span><br>How to close the door of main.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

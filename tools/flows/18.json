@@ -1,0 +1,102 @@
+{
+ "page": "chapters/chapter-18-regular-expressions/lesson.html",
+ "after": {
+  "what-is-regex": [
+   {
+    "flow": {
+     "title": "Find a phone number without knowing it",
+     "stops": [
+      {
+       "art": "page",
+       "name": "A long text",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "star",
+       "name": "The pattern",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "re.search()",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "phone",
+       "name": "Found",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Call me: 555-0142!",
+       "say": "Somewhere in this text is a phone number. You don't know which."
+      },
+      {
+       "at": 1,
+       "card": "\\d{3}-\\d{4}",
+       "say": "But you know what it looks like: three digits, a line, four digits."
+      },
+      {
+       "at": 2,
+       "card": "\\d{3}-\\d{4}",
+       "say": "Python goes along the text and compares."
+      },
+      {
+       "at": 3,
+       "card": "555-0142",
+       "say": "There it is!"
+      }
+     ]
+    }
+   }
+  ],
+  "pattern-vocabulary": [
+   {
+    "pick": {
+     "q": "What does \\d+ find in \"room 12\"?",
+     "options": [
+      "12",
+      "1"
+     ],
+     "right": 0,
+     "yes": "Yes. \\d is a digit, and + means: one or more.",
+     "no": "The plus wants as many as it can get."
+    }
+   }
+  ],
+  "gotchas": [
+   {
+    "pick": {
+     "q": "\"<b>one</b> and <b>two</b>\" with <b>.*</b>: what does it take?",
+     "options": [
+      "Only the first",
+      "Everything up to the last </b>"
+     ],
+     "right": 1,
+     "yes": "Yes, .* is greedy. With .*? it stops early.",
+     "no": "A star wants as much as possible."
+    }
+   }
+  ]
+ }
+}

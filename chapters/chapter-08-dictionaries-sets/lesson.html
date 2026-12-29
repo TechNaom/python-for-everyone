@@ -62,6 +62,9 @@
   <div class="subtopic" id="creating-accessing">
     <span class="subtopic-label">Sub-topic 1 of 6</span>
     <h2>1. Creating dictionaries &amp; accessing values</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Straight to the right drawer", "stops": [{"art": "person", "name": "A price, please", "col": 0, "lane": 0}, {"art": "lock", "name": "Key: \"tea\"", "col": 1, "lane": 0}, {"art": "house", "name": "The dictionary", "col": 2, "lane": 0}, {"art": "coin", "name": "Value: 10", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "What is the tea?", "say": "You want to know what the tea costs."}, {"at": 1, "card": "\"tea\"", "say": "\"tea\" is the key."}, {"at": 2, "card": "prices[\"tea\"]", "say": "The key opens exactly one drawer. Python doesn't look through the others."}, {"at": 3, "card": "10", "say": "In it lies the value: 10."}]}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -219,6 +222,9 @@ print("price" in product)</textarea>
   <div class="subtopic" id="dict-methods">
     <span class="subtopic-label">Sub-topic 2 of 6</span>
     <h2>2. Dictionary methods that add, update, and remove</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "prices[\"cake\"] is not there and gives an error. What is kinder?", "options": ["prices.get(\"cake\", 0)", "Try it again"], "right": 0, "yes": "Yes. Then you get 0 instead of an error.", "no": "Will the cake appear?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -487,6 +493,9 @@ for drink, price in prices.items():
   <div class="subtopic" id="sets">
     <span class="subtopic-label">Sub-topic 4 of 6</span>
     <h2>4. Sets: unique collections &amp; set operations</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "{\"tea\", \"tea\", \"milk\"}: how many things are in this set?", "options": ["3", "2"], "right": 1, "yes": "Yes. In a set everything is there only once.", "no": "How often can tea be in it?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -952,6 +961,17 @@ for word, count in counts.items():
       <li>Real-world code leans on <code>counts.get(key, 0) + 1</code> for tallying, <code>set(some_list)</code> for deduplication, and dictionaries as lookup tables in place of long <code>if</code>/<code>elif</code> chains.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.python.org/3/tutorial/datastructures.html">Data Structures</a> <span>Python</span><br>Dictionaries and sets.</li>
+    <li><a href="https://docs.python.org/3/library/stdtypes.html">Built-in Types</a> <span>Python</span><br>Every method of a dictionary.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

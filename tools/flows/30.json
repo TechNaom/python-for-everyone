@@ -1,0 +1,122 @@
+{
+ "page": "chapters/chapter-30-cicd-pipelines/lesson.html",
+ "after": {
+  "why-cicd-matters": [
+   {
+    "flow": {
+     "title": "The machine that checks everything",
+     "stops": [
+      {
+       "art": "person",
+       "name": "git push",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "A fresh computer",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "Tests run",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "yes",
+       "name": "All green",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "no",
+       "name": "Red: stop",
+       "col": 3,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Your code",
+       "say": "You push your code."
+      },
+      {
+       "at": 1,
+       "card": "Your code",
+       "say": "At once a fresh computer wakes up. It has nothing from your desk."
+      },
+      {
+       "at": 2,
+       "card": "24 tests",
+       "say": "It runs all the tests by itself."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "One is red? Then nothing goes on, and you get a message.",
+       "lit": [
+        2,
+        4
+       ]
+      },
+      {
+       "at": 3,
+       "card": "24 of 24",
+       "say": "All green. Now it may go to the others."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "matrix-and-caching": [
+   {
+    "pick": {
+     "q": "Your program should run with Python 3.13, 3.14 and 3.15. Who tests that?",
+     "options": [
+      "You, three times by hand",
+      "The matrix, all at the same time"
+     ],
+     "right": 1,
+     "yes": "Yes. One line in the file, three computers.",
+     "no": "After every change?"
+    }
+   }
+  ],
+  "status-checks-branch-protection": [
+   {
+    "pick": {
+     "q": "A test is red, and you are in a hurry. May it still go into main?",
+     "options": [
+      "Yes, just this once",
+      "No, the door is closed"
+     ],
+     "right": 1,
+     "yes": "Yes. Just for such days there is a rule.",
+     "no": "\"Just this once\" is how it always begins."
+    }
+   }
+  ]
+ }
+}

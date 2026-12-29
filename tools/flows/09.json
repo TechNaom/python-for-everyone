@@ -1,0 +1,102 @@
+{
+ "page": "chapters/chapter-09-comprehensions-lambda/lesson.html",
+ "after": {
+  "list-comprehensions": [
+   {
+    "flow": {
+     "title": "One line instead of four",
+     "stops": [
+      {
+       "art": "box",
+       "name": "[1, 2, 3, 4]",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "Even?",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "times 10",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "box",
+       "name": "[20, 40]",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "1, 2, 3, 4",
+       "say": "We have four numbers."
+      },
+      {
+       "at": 1,
+       "card": "2, 4",
+       "say": "if n % 2 == 0: only the even ones go through."
+      },
+      {
+       "at": 2,
+       "card": "20, 40",
+       "say": "n * 10: each one times ten."
+      },
+      {
+       "at": 3,
+       "card": "[20, 40]",
+       "say": "All of that is one line: [n * 10 for n in numbers if n % 2 == 0]."
+      }
+     ]
+    }
+   }
+  ],
+  "nested-comprehensions": [
+   {
+    "pick": {
+     "q": "Your one line is as long as a train, and nobody understands it. What now?",
+     "options": [
+      "Be proud",
+      "Write a normal loop"
+     ],
+     "right": 1,
+     "yes": "Yes. Short is good only while it is clear.",
+     "no": "And in a month, will you understand it?"
+    }
+   }
+  ],
+  "lambda": [
+   {
+    "pick": {
+     "q": "A small helper that you need only once, right here. What is it?",
+     "options": [
+      "A lambda",
+      "A new file"
+     ],
+     "right": 0,
+     "yes": "Yes. A function without a name.",
+     "no": "A whole file for one little line?"
+    }
+   }
+  ]
+ }
+}

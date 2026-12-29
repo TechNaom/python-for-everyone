@@ -1,0 +1,116 @@
+{
+ "page": "chapters/chapter-10-functions-deep-dive/lesson.html",
+ "after": {
+  "function-basics": [
+   {
+    "flow": {
+     "title": "A machine that you build yourself",
+     "stops": [
+      {
+       "art": "coin",
+       "name": "100 and 10",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "def discount",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "100 - 10",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "cup",
+       "name": "return 90",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "100, 10",
+       "say": "You put something in: price 100, discount 10."
+      },
+      {
+       "at": 1,
+       "card": "price=100, off=10",
+       "say": "Inside, both get a name."
+      },
+      {
+       "at": 2,
+       "card": "90",
+       "say": "The machine works it out."
+      },
+      {
+       "at": 3,
+       "card": "90",
+       "say": "return gives it back to you. You can use it a thousand times."
+      }
+     ]
+    }
+   }
+  ],
+  "scope": [
+   {
+    "pick": {
+     "q": "Inside the function you make a box called x. Is it there outside too?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "right": 1,
+     "yes": "Yes. What is made in the kitchen stays in the kitchen, unless you carry it out with return.",
+     "no": "Did anybody carry it out?"
+    }
+   }
+  ],
+  "decorators": [
+   {
+    "pick": {
+     "q": "You wrap a present. Is the present inside a different one now?",
+     "options": [
+      "Yes",
+      "No, only something came around it"
+     ],
+     "right": 1,
+     "yes": "Yes. A decorator puts something around a function.",
+     "no": "Open it and look!"
+    }
+   }
+  ],
+  "recursion": [
+   {
+    "pick": {
+     "q": "A function calls itself. What must it have?",
+     "options": [
+      "A place where it stops",
+      "A long name"
+     ],
+     "right": 0,
+     "yes": "Yes. Otherwise it never comes home.",
+     "no": "And when does it end?"
+    }
+   }
+  ]
+ }
+}

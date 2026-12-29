@@ -62,6 +62,9 @@
   <div class="subtopic" id="iterables-vs-iterators">
     <span class="subtopic-label">Sub-topic 1 of 6</span>
     <h2>1. Iterables vs. iterators</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "A book and a bookmark. Which one knows where you are?", "options": ["The book", "The bookmark"], "right": 1, "yes": "Yes. The iterator is the bookmark.", "no": "Does the book know which page you are on?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -267,6 +270,9 @@ for number in Countdown(5):
   <div class="subtopic" id="generator-functions">
     <span class="subtopic-label">Sub-topic 2 of 6</span>
     <h2>2. Generator functions and <code>yield</code></h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "One at a time, please", "stops": [{"art": "gear", "name": "The generator", "col": 0, "lane": 0}, {"art": "person", "name": "next()", "col": 1, "lane": 0}, {"art": "box", "name": "yield 1", "col": 2, "lane": 0}, {"art": "clock", "name": "It waits", "col": 1, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 1]], "steps": [{"at": 0, "card": "A million numbers", "say": "A million numbers. All at once would fill the whole kitchen."}, {"at": 1, "card": "One, please", "say": "So you ask for only one."}, {"at": 2, "card": "1", "say": "yield hands you the 1."}, {"at": 3, "card": "Pause", "say": "And then it stops and remembers where it was."}, {"at": 1, "card": "The next one", "say": "You ask again."}, {"at": 2, "card": "2", "say": "And it goes on from there: 2. There is never more than one in the kitchen."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -587,6 +593,9 @@ print(list(evens_gen))</textarea>
   <div class="subtopic" id="context-managers-with">
     <span class="subtopic-label">Sub-topic 4 of 6</span>
     <h2>4. The <code>with</code> statement, generalized</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "with ... : what happens at the end, even if there is an error?", "options": ["Nothing", "It tidies up"], "right": 1, "yes": "Yes. That is what with is for.", "no": "Think of the file that closes by itself."}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -1015,6 +1024,17 @@ log line 4</code></pre>
       <li>Combining a generator function with <code>with open(...) as f:</code> is the standard real-world pattern for streaming huge files line-by-line without ever loading the whole thing into memory.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.python.org/3/howto/functional.html">Functional programming guide</a> <span>Python</span><br>Iterators and generators.</li>
+    <li><a href="https://docs.python.org/3/library/contextlib.html">contextlib: tools for with</a> <span>Python</span><br>Build your own with.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

@@ -67,6 +67,9 @@
   <div class="subtopic" id="what-is-a-web-framework">
     <span class="subtopic-label">Sub-topic 1 of 7</span>
     <h2>1. What a web framework is, and the request/response cycle</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "What happens when you open a page", "stops": [{"art": "computer", "name": "The browser", "col": 0, "lane": 0}, {"art": "mail", "name": "GET /menu", "col": 1, "lane": 0}, {"art": "gear", "name": "@app.get(\"/menu\")", "col": 2, "lane": 0}, {"art": "book", "name": "Your function", "col": 3, "lane": 0}, {"art": "page", "name": "The answer", "col": 2, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4], [4, 0]], "steps": [{"at": 0, "card": "/menu", "say": "Somebody opens /menu."}, {"at": 1, "card": "GET /menu", "say": "The browser sends a question."}, {"at": 2, "card": "GET /menu", "say": "The framework looks: which function belongs to /menu?"}, {"at": 3, "card": "menu()", "say": "It calls your function."}, {"at": 4, "card": "tea, milk", "say": "That gives something back."}, {"at": 0, "card": "tea, milk", "say": "And the person sees the menu. You wrote only the function."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -643,6 +646,9 @@ print(list_tasks(done=True))</code></pre>
   <div class="subtopic" id="fastapi-pydantic">
     <span class="subtopic-label">Sub-topic 5 of 7</span>
     <h2>5. Pydantic models and automatic <code>/docs</code></h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Somebody sends price: \"cheap\". It should be a number. Who notices?", "options": ["Pydantic, right at the door", "Nobody"], "right": 0, "yes": "Yes. It checks before your function begins.", "no": "What did you write in the model?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -791,6 +797,9 @@ print(validate_task_shape({"title": "Water the plants", "done": "yes"}))</code><
   <div class="subtopic" id="flask-vs-fastapi">
     <span class="subtopic-label">Sub-topic 6 of 7</span>
     <h2>6. Flask vs. FastAPI, side by side</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You build an interface for other programs, with checks. What fits well?", "options": ["FastAPI", "A picture"], "right": 0, "yes": "Yes. Flask is good too, but there you do the checks yourself.", "no": "Can a program use a picture?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -971,6 +980,17 @@ Concurrency style   Synchronous by default       async-friendly by default</code
       <li>Every runnable example in this chapter used a plain function or class standing in for a real route, since no live Flask/FastAPI server can run inside this course &mdash; the decorators, classes, and calls shown are the genuine APIs, installable with <code>pip install flask</code> / <code>pip install fastapi uvicorn</code>.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://flask.palletsprojects.com/en/stable/quickstart/">Flask: Quickstart</a> <span>Flask</span><br>The first pages with Flask.</li>
+    <li><a href="https://fastapi.tiangolo.com/tutorial/">FastAPI: Tutorial</a> <span>FastAPI</span><br>The first interface with FastAPI.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

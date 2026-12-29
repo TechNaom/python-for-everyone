@@ -1,0 +1,102 @@
+{
+ "page": "chapters/chapter-23-numpy-data-analysis/lesson.html",
+ "after": {
+  "indexing-masking": [
+   {
+    "flow": {
+     "title": "Only the big ones, please",
+     "stops": [
+      {
+       "art": "box",
+       "name": "[5, 12, 8, 20]",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "> 10",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "chip",
+       "name": "F T F T",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "cup",
+       "name": "[12, 20]",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "5, 12, 8, 20",
+       "say": "Four numbers in a NumPy array."
+      },
+      {
+       "at": 1,
+       "card": "> 10 ?",
+       "say": "You ask all of them at once: are you more than 10?"
+      },
+      {
+       "at": 2,
+       "card": "F, T, F, T",
+       "say": "The answer is a row of no and yes. This is called a mask."
+      },
+      {
+       "at": 3,
+       "card": "12, 20",
+       "say": "Put the mask on, and only the yes ones are left. No loop!"
+      }
+     ]
+    }
+   }
+  ],
+  "vectorized-broadcasting": [
+   {
+    "pick": {
+     "q": "np.array([1, 2, 3]) * 10. What comes out?",
+     "options": [
+      "[10, 20, 30]",
+      "The list ten times"
+     ],
+     "right": 0,
+     "yes": "Yes. Each number is multiplied. A normal list would be repeated.",
+     "no": "That would happen with a normal list."
+    }
+   }
+  ],
+  "aggregates-axis": [
+   {
+    "pick": {
+     "q": "In a table of shops (rows) and days (columns): sum(axis=0) adds ...",
+     "options": [
+      "down, for each day",
+      "across, for each shop"
+     ],
+     "right": 0,
+     "yes": "Yes. axis=0 goes down the rows.",
+     "no": "axis=1 does that. 0 goes down."
+    }
+   }
+  ]
+ }
+}

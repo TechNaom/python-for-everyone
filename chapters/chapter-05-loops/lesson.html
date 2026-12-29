@@ -57,6 +57,9 @@
   <div class="subtopic" id="while">
     <span class="subtopic-label">Sub-topic 1 of 4</span>
     <h2>1. while loops</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Round and round until it is enough", "stops": [{"art": "star", "name": "count = 1", "col": 0, "lane": 0}, {"art": "question", "name": "count <= 3 ?", "col": 1, "lane": 0}, {"art": "page", "name": "print(count)", "col": 2, "lane": 0}, {"art": "gear", "name": "count + 1", "col": 2, "lane": 1}, {"art": "yes", "name": "Done", "col": 1, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 1], [1, 4]], "steps": [{"at": 0, "card": "1", "say": "We begin with 1."}, {"at": 1, "card": "1", "say": "Is 1 at most 3? Yes, in we go."}, {"at": 2, "card": "1", "say": "Show it: 1."}, {"at": 3, "card": "2", "say": "Make it one more: 2."}, {"at": 1, "card": "2", "say": "And ask again. Is 2 at most 3? Yes."}, {"at": null, "card": "", "say": "The same with 2 and with 3 ...", "lit": [1, 2, 3]}, {"at": null, "card": "", "say": "With 4 the answer is no. The loop is over.", "lit": [1, 4]}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <p>
       A <code>while</code> loop repeats its block as long as a condition
       stays <code>True</code>. Every <code>while</code> loop needs three
@@ -172,6 +175,9 @@ Register unlocked.</code></pre>
   <div class="subtopic" id="for-range">
     <span class="subtopic-label">Sub-topic 2 of 4</span>
     <h2>2. for loops and range()</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "range(5): which numbers come?", "options": ["1 2 3 4 5", "0 1 2 3 4"], "right": 1, "yes": "Yes. Five numbers, but it begins with 0.", "no": "Where does Python begin to count?"}</script></div>
+<!-- /moving pictures -->
     <p>
       When you already know how many times you want to repeat something,
       a <code>for</code> loop combined with <code>range()</code> is more
@@ -401,6 +407,9 @@ print("Expected check digit:", check_digit)</code></pre>
   <div class="subtopic" id="break-continue">
     <span class="subtopic-label">Sub-topic 4 of 4</span>
     <h2>4. break &amp; continue</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You look for a red sock. You find it in the third box. Do you open the other ten?", "options": ["Yes", "No, break"], "right": 1, "yes": "Yes. break jumps out of the loop.", "no": "What for?"}</script></div>
+<!-- /moving pictures -->
     <p>
       Sometimes you need to exit a loop early, or skip just one iteration
       without stopping the whole thing. <code>break</code> and
@@ -522,6 +531,17 @@ Total revenue: $20.5</code></pre>
       <li><code>break</code> exits a loop early; <code>continue</code> skips just the current iteration.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.python.org/3/tutorial/controlflow.html">More Control Flow Tools</a> <span>Python</span><br>for, range, break and continue.</li>
+    <li><a href="https://docs.python.org/3/howto/functional.html">Functional programming guide</a> <span>Python</span><br>How loops work inside.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../chapter-04-control-flow/lesson.html">&larr; Chapter 4</a>

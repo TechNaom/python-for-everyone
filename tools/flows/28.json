@@ -1,0 +1,102 @@
+{
+ "page": "chapters/chapter-28-git-fundamentals/lesson.html",
+ "after": {
+  "core-workflow": [
+   {
+    "flow": {
+     "title": "From your desk into the history",
+     "stops": [
+      {
+       "art": "page",
+       "name": "You change a file",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "box",
+       "name": "git add",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "photo",
+       "name": "git commit",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "book",
+       "name": "The history",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "menu.py",
+       "say": "You change menu.py. So far only on your desk."
+      },
+      {
+       "at": 1,
+       "card": "menu.py",
+       "say": "git add: put it into the box. This one should come along."
+      },
+      {
+       "at": 2,
+       "card": "\"Add tea\"",
+       "say": "git commit: take a photo of the box and write a sentence under it."
+      },
+      {
+       "at": 3,
+       "card": "Photo no. 8",
+       "say": "The photo hangs in the history. You can always go back there."
+      }
+     ]
+    }
+   }
+  ],
+  "branching": [
+   {
+    "pick": {
+     "q": "You want to try something crazy. Where?",
+     "options": [
+      "Right on main",
+      "On your own branch"
+     ],
+     "right": 1,
+     "yes": "Yes. If it goes wrong, main has noticed nothing.",
+     "no": "And the others who use main?"
+    }
+   }
+  ],
+  "undoing-things": [
+   {
+    "pick": {
+     "q": "Others already have your commit. How do you take it back?",
+     "options": [
+      "git revert",
+      "Delete the history"
+     ],
+     "right": 0,
+     "yes": "Yes. revert makes a new commit that undoes the old one.",
+     "no": "And the history of the others?"
+    }
+   }
+  ]
+ }
+}

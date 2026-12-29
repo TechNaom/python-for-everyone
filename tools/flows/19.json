@@ -1,0 +1,133 @@
+{
+ "page": "chapters/chapter-19-apis-json/lesson.html",
+ "after": {
+  "pipeline": [
+   {
+    "flow": {
+     "title": "Ask another program",
+     "stops": [
+      {
+       "art": "computer",
+       "name": "Your program",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "mail",
+       "name": "A question",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "cloud",
+       "name": "The weather server",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "JSON text",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "book",
+       "name": "A dictionary",
+       "col": 3,
+       "lane": 1
+      },
+      {
+       "art": "cup",
+       "name": "\"31 degrees\"",
+       "col": 2,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       5
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Weather in Pune?",
+       "say": "You want to know the weather."
+      },
+      {
+       "at": 1,
+       "card": "?city=Pune",
+       "say": "requests.get() sends the question."
+      },
+      {
+       "at": 2,
+       "card": "?city=Pune",
+       "say": "The server looks it up."
+      },
+      {
+       "at": 3,
+       "card": "{\"temp\": 31}",
+       "say": "Back comes text in the form of JSON. First look: is the status 200?"
+      },
+      {
+       "at": 4,
+       "card": "data[\"temp\"]",
+       "say": "Python makes a dictionary out of it. That one you know already."
+      },
+      {
+       "at": 5,
+       "card": "31 degrees",
+       "say": "And you show only what the person wants to see."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "error-handling": [
+   {
+    "pick": {
+     "q": "The server answers with 404. What does it mean?",
+     "options": [
+      "All fine",
+      "Not found"
+     ],
+     "right": 1,
+     "yes": "Yes. Always look at the number before you use the answer.",
+     "no": "Did you ever see that on a web page?"
+    }
+   }
+  ],
+  "what-is-api": [
+   {
+    "pick": {
+     "q": "In a restaurant: do you go into the kitchen yourself?",
+     "options": [
+      "Yes",
+      "No, there is a waiter"
+     ],
+     "right": 1,
+     "yes": "Yes. An API is the waiter between two programs.",
+     "no": "The cook would be surprised!"
+    }
+   }
+  ]
+ }
+}

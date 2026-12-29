@@ -1,0 +1,126 @@
+{
+ "page": "chapters/chapter-12-exception-handling/lesson.html",
+ "after": {
+  "multiple-except-else-finally": [
+   {
+    "flow": {
+     "title": "When something falls down",
+     "stops": [
+      {
+       "art": "page",
+       "name": "try",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "Did it work?",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "yes",
+       "name": "else",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "heart",
+       "name": "except",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "house",
+       "name": "finally",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "int(\"ten\")",
+       "say": "You try to make a number from \"ten\"."
+      },
+      {
+       "at": 1,
+       "card": "int(\"ten\")",
+       "say": "Does it work? No, a ValueError!"
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "If it had worked, we would go on here.",
+       "lit": [
+        1,
+        2
+       ]
+      },
+      {
+       "at": 3,
+       "card": "\"A number, please\"",
+       "say": "except catches it, and says kindly what is missing."
+      },
+      {
+       "at": 4,
+       "card": "Tidy up",
+       "say": "finally always comes, good or bad. Here you tidy up."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "try-except-basics": [
+   {
+    "pick": {
+     "q": "except: without a name catches every error. Is that good?",
+     "options": [
+      "Yes, then there is peace",
+      "No, it hides real mistakes"
+     ],
+     "right": 1,
+     "yes": "Yes. Catch only what you expect.",
+     "no": "It is quiet. But is it all right?"
+    }
+   }
+  ],
+  "raise": [
+   {
+    "pick": {
+     "q": "Somebody wants to pay in minus 50. What does your function do?",
+     "options": [
+      "Takes it",
+      "raise: that doesn't work"
+     ],
+     "right": 1,
+     "yes": "Yes. Say no early, and say why.",
+     "no": "Then the money would get less!"
+    }
+   }
+  ]
+ }
+}

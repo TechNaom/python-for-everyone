@@ -1,0 +1,141 @@
+{
+ "page": "chapters/chapter-05-loops/lesson.html",
+ "after": {
+  "while": [
+   {
+    "flow": {
+     "title": "Round and round until it is enough",
+     "stops": [
+      {
+       "art": "star",
+       "name": "count = 1",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "question",
+       "name": "count <= 3 ?",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "print(count)",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "count + 1",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "yes",
+       "name": "Done",
+       "col": 1,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       1
+      ],
+      [
+       1,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "1",
+       "say": "We begin with 1."
+      },
+      {
+       "at": 1,
+       "card": "1",
+       "say": "Is 1 at most 3? Yes, in we go."
+      },
+      {
+       "at": 2,
+       "card": "1",
+       "say": "Show it: 1."
+      },
+      {
+       "at": 3,
+       "card": "2",
+       "say": "Make it one more: 2."
+      },
+      {
+       "at": 1,
+       "card": "2",
+       "say": "And ask again. Is 2 at most 3? Yes."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "The same with 2 and with 3 ...",
+       "lit": [
+        1,
+        2,
+        3
+       ]
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "With 4 the answer is no. The loop is over.",
+       "lit": [
+        1,
+        4
+       ]
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "for-range": [
+   {
+    "pick": {
+     "q": "range(5): which numbers come?",
+     "options": [
+      "1 2 3 4 5",
+      "0 1 2 3 4"
+     ],
+     "right": 1,
+     "yes": "Yes. Five numbers, but it begins with 0.",
+     "no": "Where does Python begin to count?"
+    }
+   }
+  ],
+  "break-continue": [
+   {
+    "pick": {
+     "q": "You look for a red sock. You find it in the third box. Do you open the other ten?",
+     "options": [
+      "Yes",
+      "No, break"
+     ],
+     "right": 1,
+     "yes": "Yes. break jumps out of the loop.",
+     "no": "What for?"
+    }
+   }
+  ]
+ }
+}

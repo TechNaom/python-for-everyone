@@ -66,6 +66,9 @@
   <div class="subtopic" id="why-testing-matters">
     <span class="subtopic-label">Sub-topic 1 of 6</span>
     <h2>1. Why testing matters</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "A test in three small steps", "stops": [{"art": "box", "name": "Prepare", "col": 0, "lane": 0}, {"art": "gear", "name": "Do it", "col": 1, "lane": 0}, {"art": "question", "name": "Compare", "col": 2, "lane": 0}, {"art": "yes", "name": "Green", "col": 3, "lane": 0}, {"art": "no", "name": "Red", "col": 3, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [2, 4]], "steps": [{"at": 0, "card": "100 and 10", "say": "Prepare: price 100, discount 10."}, {"at": 1, "card": "discount(100, 10)", "say": "Do it: call the function."}, {"at": 2, "card": "90 == 90 ?", "say": "Compare: is it what you expect?"}, {"at": null, "card": "", "say": "If not, it goes red, and tells you where.", "lit": [2, 4]}, {"at": 3, "card": "Green", "say": "Yes, green. From now on the computer checks it every time, in a moment."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -735,6 +738,9 @@ test_fixture_pytest.py::test_cart_starts_empty PASSED
   <div class="subtopic" id="mocking">
     <span class="subtopic-label">Sub-topic 5 of 6</span>
     <h2>5. Mocking and test doubles</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Your test should not send a real mail. What do you use?", "options": ["A stand-in that only pretends", "The mail of your boss"], "right": 0, "yes": "Yes. Like a stunt double in a film.", "no": "Please don't!"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -929,6 +935,9 @@ OK</code></pre>
   <div class="subtopic" id="coverage-good-tests">
     <span class="subtopic-label">Sub-topic 6 of 6</span>
     <h2>6. Test coverage and what "good tests" actually look like</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "100 percent of the lines were run in tests. Are there no more mistakes?", "options": ["None", "There can be some"], "right": 1, "yes": "Yes. Run does not mean checked.", "no": "Did anybody look at the result?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -1147,6 +1156,17 @@ print("full percent passed")
       <li>Coverage measures which lines ran, not whether the right cases were tested; good tests follow the AAA pattern, cover edge cases deliberately, use descriptive names, and skip testing the language itself.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.pytest.org/en/stable/getting-started.html">pytest: Get Started</a> <span>pytest</span><br>The first test in two minutes.</li>
+    <li><a href="https://docs.python.org/3/library/unittest.mock.html">unittest.mock: mock object library</a> <span>Python</span><br>Stand-ins for a test.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

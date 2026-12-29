@@ -1,0 +1,102 @@
+{
+ "page": "chapters/chapter-11-modules-packages/lesson.html",
+ "after": {
+  "what-is-a-module": [
+   {
+    "flow": {
+     "title": "Fetch a tool from the shelf",
+     "stops": [
+      {
+       "art": "page",
+       "name": "Your program",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "book",
+       "name": "import math",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "math.sqrt(16)",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "cup",
+       "name": "4.0",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "The root of 16?",
+       "say": "You need the square root of 16."
+      },
+      {
+       "at": 1,
+       "card": "math",
+       "say": "You don't have to build that. import fetches the box with the maths tools."
+      },
+      {
+       "at": 2,
+       "card": "16",
+       "say": "math.sqrt: take the tool sqrt from the box math."
+      },
+      {
+       "at": 3,
+       "card": "4.0",
+       "say": "Done. Somebody else built it, and tested it for years."
+      }
+     ]
+    }
+   }
+  ],
+  "import-variations": [
+   {
+    "pick": {
+     "q": "from math import * brings everything. Is that a good idea?",
+     "options": [
+      "Yes, then I have it all",
+      "No, I don't know any more what comes from where"
+     ],
+     "right": 1,
+     "yes": "Yes. Take only what you need.",
+     "no": "And if two tools have the same name?"
+    }
+   }
+  ],
+  "random-module": [
+   {
+    "pick": {
+     "q": "random.randint(1, 6): can a 6 come?",
+     "options": [
+      "Yes",
+      "No, it stops before 6"
+     ],
+     "right": 0,
+     "yes": "Yes. Here the last number belongs to it. With range() it doesn't.",
+     "no": "It is a dice!"
+    }
+   }
+  ]
+ }
+}

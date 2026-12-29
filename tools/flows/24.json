@@ -1,0 +1,126 @@
+{
+ "page": "chapters/chapter-24-pandas-data-analysis/lesson.html",
+ "after": {
+  "grouping-aggregation": [
+   {
+    "flow": {
+     "title": "Split, count, put together",
+     "stops": [
+      {
+       "art": "page",
+       "name": "All sales",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "house",
+       "name": "Pune",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "house",
+       "name": "Delhi",
+       "col": 1,
+       "lane": 1
+      },
+      {
+       "art": "chip",
+       "name": "Add up",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "book",
+       "name": "A small table",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "1,000 rows",
+       "say": "A thousand sales in one long table."
+      },
+      {
+       "at": 1,
+       "card": "The Pune rows",
+       "say": "groupby(\"city\") makes a pile for each city. Here Pune."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "And here Delhi.",
+       "lit": [
+        0,
+        2
+       ]
+      },
+      {
+       "at": 3,
+       "card": "sum()",
+       "say": "Each pile is added up."
+      },
+      {
+       "at": 4,
+       "card": "Pune 700, Delhi 300",
+       "say": "And out comes a small table that you can read at once."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "columns-missing-data": [
+   {
+    "pick": {
+     "q": "In 3 of 100 rows the price is missing. You just write 0. Good?",
+     "options": [
+      "Yes",
+      "No, then the average is wrong"
+     ],
+     "right": 1,
+     "yes": "Yes. First think about why it is missing.",
+     "no": "Were they given away for nothing?"
+    }
+   }
+  ],
+  "inspecting-data": [
+   {
+    "pick": {
+     "q": "You get a new table. What do you do first?",
+     "options": [
+      "Calculate at once",
+      "df.head() and df.info()"
+     ],
+     "right": 1,
+     "yes": "Yes. First look, then calculate.",
+     "no": "Do you know yet what is in it?"
+    }
+   }
+  ]
+ }
+}

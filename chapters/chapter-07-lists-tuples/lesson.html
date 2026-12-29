@@ -189,6 +189,9 @@ print(cart)</textarea>
   <div class="subtopic" id="list-methods">
     <span class="subtopic-label">Sub-topic 2 of 6</span>
     <h2>2. List methods that grow, shrink, and reorder a list</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "[\"tea\", \"milk\"].append(\"sugar\"): where does the sugar go?", "options": ["To the front", "To the end"], "right": 1, "yes": "Yes. Like in a queue, at the back.", "no": "Where do you go when you join a queue?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -367,6 +370,9 @@ print(next_up, "is being served. Remaining:", queue)</textarea>
   <div class="subtopic" id="tuples">
     <span class="subtopic-label">Sub-topic 3 of 6</span>
     <h2>3. Tuples: immutable sequences &amp; packing/unpacking</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The days of the week never change. List or tuple?", "options": ["List", "Tuple"], "right": 1, "yes": "Yes. Then nobody can change them by mistake.", "no": "Should somebody be able to delete the Monday?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -627,6 +633,9 @@ print("Center square:", board[1][1])</textarea>
   <div class="subtopic" id="copying-lists">
     <span class="subtopic-label">Sub-topic 5 of 6</span>
     <h2>5. Copying lists: shallow copies &amp; the is-vs-== trap</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Two names, one list", "stops": [{"art": "star", "name": "a", "col": 0, "lane": 0}, {"art": "star", "name": "b = a", "col": 0, "lane": 1}, {"art": "box", "name": "One list", "col": 1, "lane": 0}, {"art": "box", "name": "A real copy", "col": 2, "lane": 1}, {"art": "star", "name": "c = a.copy()", "col": 2, "lane": 0}], "links": [[0, 2], [1, 2], [2, 3], [4, 3]], "steps": [{"at": 0, "card": "[tea, milk]", "say": "a is a list: tea and milk."}, {"at": 2, "card": "[tea, milk]", "say": "The list lies here. a only points to it."}, {"at": null, "card": "", "say": "b = a does not make a second list. b points to the same one!", "lit": [0, 1, 2]}, {"at": null, "card": "", "say": "If b adds sugar, a has sugar too. Surprise!", "lit": [0, 1, 2]}, {"at": 3, "card": "[tea, milk]", "say": "Do you want your own? Then .copy() makes a real second one."}, {"at": null, "card": "", "say": "Now c can do what it likes, and a stays as it was.", "lit": [4, 3]}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -914,6 +923,17 @@ print(f"Total shipped revenue: ${total_shipped:.2f}")</textarea>
       <li>Real-world batch processing loops over a list of records (orders, rows, coordinates), filtering and accumulating — the exact pattern this chapter's capstone walked through.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.python.org/3/tutorial/datastructures.html">Data Structures</a> <span>Python</span><br>Lists and tuples.</li>
+    <li><a href="https://docs.python.org/3/library/copy.html">copy: shallow and deep copies</a> <span>Python</span><br>A real copy, also of lists in lists.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

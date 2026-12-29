@@ -64,6 +64,9 @@
   <div class="subtopic" id="function-basics">
     <span class="subtopic-label">Sub-topic 1 of 8</span>
     <h2>1. Defining functions: <code>def</code>, parameters, <code>return</code></h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "A machine that you build yourself", "stops": [{"art": "coin", "name": "100 and 10", "col": 0, "lane": 0}, {"art": "gear", "name": "def discount", "col": 1, "lane": 0}, {"art": "chip", "name": "100 - 10", "col": 2, "lane": 0}, {"art": "cup", "name": "return 90", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "100, 10", "say": "You put something in: price 100, discount 10."}, {"at": 1, "card": "price=100, off=10", "say": "Inside, both get a name."}, {"at": 2, "card": "90", "say": "The machine works it out."}, {"at": 3, "card": "90", "say": "return gives it back to you. You can use it a thousand times."}]}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -501,6 +504,9 @@ describe_pizza("pepperoni", "olives", size="large", crust="thin")</textarea>
   <div class="subtopic" id="scope">
     <span class="subtopic-label">Sub-topic 4 of 8</span>
     <h2>4. Variable scope: local, global, and <code>nonlocal</code></h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Inside the function you make a box called x. Is it there outside too?", "options": ["Yes", "No"], "right": 1, "yes": "Yes. What is made in the kitchen stays in the kitchen, unless you carry it out with return.", "no": "Did anybody carry it out?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -642,6 +648,9 @@ print(score)</textarea>
   <div class="subtopic" id="recursion">
     <span class="subtopic-label">Sub-topic 5 of 8</span>
     <h2>5. Recursive functions</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "A function calls itself. What must it have?", "options": ["A place where it stops", "A long name"], "right": 0, "yes": "Yes. Otherwise it never comes home.", "no": "And when does it end?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -923,6 +932,9 @@ print(hi_greeter("Zoe"))</textarea>
   <div class="subtopic" id="decorators">
     <span class="subtopic-label">Sub-topic 7 of 8</span>
     <h2>7. Decorators</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You wrap a present. Is the present inside a different one now?", "options": ["Yes", "No, only something came around it"], "right": 1, "yes": "Yes. A decorator puts something around a function.", "no": "Open it and look!"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -1242,6 +1254,17 @@ print(can_log_in("z", "12"))</textarea>
       <li>Real, maintainable codebases are built from many small, well-named functions, each doing one job, calling each other to build up bigger behavior.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.python.org/3/tutorial/controlflow.html">More Control Flow Tools</a> <span>Python</span><br>Functions, from simple to deep.</li>
+    <li><a href="https://docs.python.org/3/howto/functional.html">Functional programming guide</a> <span>Python</span><br>Functions that give back functions.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

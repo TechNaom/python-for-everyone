@@ -137,6 +137,9 @@ project_final_ACTUALLY_final_fixed/</code></pre>
   <div class="subtopic" id="core-workflow">
     <span class="subtopic-label">Sub-topic 2 of 6</span>
     <h2>2. The core git workflow</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "From your desk into the history", "stops": [{"art": "page", "name": "You change a file", "col": 0, "lane": 0}, {"art": "box", "name": "git add", "col": 1, "lane": 0}, {"art": "photo", "name": "git commit", "col": 2, "lane": 0}, {"art": "book", "name": "The history", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "menu.py", "say": "You change menu.py. So far only on your desk."}, {"at": 1, "card": "menu.py", "say": "git add: put it into the box. This one should come along."}, {"at": 2, "card": "\"Add tea\"", "say": "git commit: take a photo of the box and write a sentence under it."}, {"at": 3, "card": "Photo no. 8", "say": "The photo hangs in the history. You can always go back there."}]}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -345,6 +348,9 @@ c8e706b Add complete_task function
   <div class="subtopic" id="branching">
     <span class="subtopic-label">Sub-topic 3 of 6</span>
     <h2>3. Branching</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You want to try something crazy. Where?", "options": ["Right on main", "On your own branch"], "right": 1, "yes": "Yes. If it goes wrong, main has noticed nothing.", "no": "And the others who use main?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -858,6 +864,9 @@ abaf902 Add task_count and pending_count helpers
   <div class="subtopic" id="undoing-things">
     <span class="subtopic-label">Sub-topic 6 of 6</span>
     <h2>6. Undoing things safely</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Others already have your commit. How do you take it back?", "options": ["git revert", "Delete the history"], "right": 0, "yes": "Yes. revert makes a new commit that undoes the old one.", "no": "And the history of the others?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -1161,6 +1170,17 @@ e230a4a Add important_feature: sort tasks</code></pre>
       <li><code>restore</code>, <code>reset</code> (soft/mixed/hard), and <code>revert</code> each undo something different, with different safety guarantees; <code>stash</code> shelves work temporarily; <code>reflog</code> is the recovery net when a hard reset removes more than intended.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://git-scm.com/book/en/v2">Pro Git, a free book</a> <span>Chacon and Straub</span><br>The whole book, free to read.</li>
+    <li><a href="https://git-scm.com/book/en/v2/Git-Branching-Branches-in-a-Nutshell">Pro Git: Branches in a Nutshell</a> <span>Chacon and Straub</span><br>Branches, with pictures.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

@@ -58,6 +58,9 @@
   <div class="subtopic" id="naming">
     <span class="subtopic-label">Sub-topic 1 of 4</span>
     <h2>1. Naming variables properly</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Which name do you still understand in a month?", "options": ["x2", "price_of_tea"], "right": 1, "yes": "Yes. A good name saves you a comment.", "no": "What was x2 again?"}</script></div>
+<!-- /moving pictures -->
     <p>
       In Chapter 1 you wrote <code>name = "Asha"</code> without worrying too
       much about what names are allowed. Python actually has firm rules
@@ -114,6 +117,9 @@ user$name = "invalid"   &#35; no special symbols allowed</code></pre>
   <div class="subtopic" id="auto-types">
     <span class="subtopic-label">Sub-topic 2 of 4</span>
     <h2>2. Python decides the type for you</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "x = 7, and then x = \"seven\". Does Python allow that?", "options": ["Yes", "No"], "right": 0, "yes": "Yes. Python looks at the thing, not at the box.", "no": "In some languages no. Python is more relaxed."}</script></div>
+<!-- /moving pictures -->
     <p>
       In languages like Java or C, you must announce a variable's type
       before using it. Python doesn't ask you to &mdash; it looks at the
@@ -269,6 +275,9 @@ print(id(second_age))   &#35; often the SAME address as user_age!</code></pre>
   <div class="subtopic" id="conversion">
     <span class="subtopic-label">Sub-topic 4 of 4</span>
     <h2>4. Converting between types</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "The number that is no number", "stops": [{"art": "person", "name": "You type 5", "col": 0, "lane": 0}, {"art": "page", "name": "\"5\" is text", "col": 1, "lane": 0}, {"art": "no", "name": "\"5\" + \"5\" = \"55\"", "col": 2, "lane": 1}, {"art": "gear", "name": "int()", "col": 2, "lane": 0}, {"art": "yes", "name": "5 + 5 = 10", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [1, 3], [3, 4]], "steps": [{"at": 0, "card": "5", "say": "You type 5."}, {"at": 1, "card": "\"5\"", "say": "But input() always gives text. The quotes show it."}, {"at": null, "card": "", "say": "Text plus text is only stuck together: \"55\".", "lit": [1, 2]}, {"at": 3, "card": "5", "say": "So send it through int(). It makes a real number out of it."}, {"at": 4, "card": "10", "say": "Now 5 + 5 is 10."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <p>
       Remember from Chapter 1: <code>input()</code> always returns a
       string, even if the person types a number. On the PixelHub signup
@@ -361,6 +370,17 @@ print(type(user_age))</textarea>
       <li>Convert between types explicitly with <code>int()</code>, <code>float()</code>, <code>str()</code>, <code>bool()</code>, <code>complex()</code> &mdash; watch out for the <code>bool()</code>-on-strings trap.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.python.org/3/library/stdtypes.html">Built-in Types</a> <span>Python</span><br>All the kinds of values.</li>
+    <li><a href="https://peps.python.org/pep-0008/">PEP 8: Style Guide for Python Code</a> <span>Python</span><br>How to choose good names.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../chapter-01-first-program/lesson.html">&larr; Chapter 1</a>

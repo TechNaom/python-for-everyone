@@ -1,0 +1,123 @@
+{
+ "page": "chapters/chapter-16-inheritance-polymorphism/lesson.html",
+ "after": {
+  "polymorphism": [
+   {
+    "flow": {
+     "title": "One word, different answers",
+     "stops": [
+      {
+       "art": "person",
+       "name": "speak()!",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "dog",
+       "name": "Dog",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "cat",
+       "name": "Cat",
+       "col": 1,
+       "lane": 1
+      },
+      {
+       "art": "page",
+       "name": "The list",
+       "col": 2,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "speak()",
+       "say": "You say to all animals the same word: speak!"
+      },
+      {
+       "at": 1,
+       "card": "speak()",
+       "say": "The dog knows its own way."
+      },
+      {
+       "at": 3,
+       "card": "Woof",
+       "say": "Woof."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "The cat does the same word in its way: meow.",
+       "lit": [
+        0,
+        2,
+        3
+       ]
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "You don't have to ask who it is. A new animal? The loop stays as it is.",
+       "lit": [
+        0,
+        1,
+        2,
+        3
+       ]
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "basic-inheritance": [
+   {
+    "pick": {
+     "q": "class Dog(Animal): what does the dog get for free?",
+     "options": [
+      "Nothing",
+      "All that an animal can do"
+     ],
+     "right": 1,
+     "yes": "Yes. You write only what is new.",
+     "no": "What stands in the brackets?"
+    }
+   }
+  ],
+  "super-init": [
+   {
+    "pick": {
+     "q": "You build a second floor. Do you need the first one?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "right": 0,
+     "yes": "Yes. super().__init__() builds the ground floor first.",
+     "no": "Where should it stand?"
+    }
+   }
+  ]
+ }
+}

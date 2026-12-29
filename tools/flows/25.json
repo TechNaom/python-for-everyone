@@ -1,0 +1,118 @@
+{
+ "page": "chapters/chapter-25-memory-management/lesson.html",
+ "after": {
+  "how-python-manages-memory": [
+   {
+    "flow": {
+     "title": "Who still needs this list?",
+     "stops": [
+      {
+       "art": "star",
+       "name": "a = [1, 2]",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "box",
+       "name": "The list: 1",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "star",
+       "name": "b = a: 2",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "del a, del b",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "cloud",
+       "name": "0: gone",
+       "col": 1,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "[1, 2]",
+       "say": "You make a list. a points to it."
+      },
+      {
+       "at": 1,
+       "card": "Counter: 1",
+       "say": "Python keeps a counter: one name points here."
+      },
+      {
+       "at": 2,
+       "card": "Counter: 2",
+       "say": "b = a. Now there are two."
+      },
+      {
+       "at": 3,
+       "card": "Counter: 1, 0",
+       "say": "You take both names away. The counter falls to 0."
+      },
+      {
+       "at": 4,
+       "card": "Room is free",
+       "say": "Nobody needs it any more, so Python clears it away."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "mutable-default-argument": [
+   {
+    "pick": {
+     "q": "def add(x, box=[]): you call it twice, with 1 and with 2. What is in the box after that?",
+     "options": [
+      "[2]",
+      "[1, 2]"
+     ],
+     "right": 1,
+     "yes": "Yes! The box is made only once. Take None and build a new one inside.",
+     "no": "When is this box made?"
+    }
+   }
+  ],
+  "generators-memory": [
+   {
+    "pick": {
+     "q": "A file with ten million lines. How do you read it?",
+     "options": [
+      "All at once",
+      "Line by line"
+     ],
+     "right": 1,
+     "yes": "Yes. Then there is only one line in memory.",
+     "no": "Does it all fit on the table?"
+    }
+   }
+  ]
+ }
+}

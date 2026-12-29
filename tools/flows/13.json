@@ -1,0 +1,117 @@
+{
+ "page": "chapters/chapter-13-file-handling-csv/lesson.html",
+ "after": {
+  "opening-files": [
+   {
+    "flow": {
+     "title": "Read a file, and close it again",
+     "stops": [
+      {
+       "art": "page",
+       "name": "sales.csv",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "lock",
+       "name": "with open(...)",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "Line by line",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "coin",
+       "name": "Add it up",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "house",
+       "name": "Closed",
+       "col": 4,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "3 lines",
+       "say": "There is a file with three lines."
+      },
+      {
+       "at": 1,
+       "card": "3 lines",
+       "say": "with open() opens the door."
+      },
+      {
+       "at": 2,
+       "card": "tea,10",
+       "say": "You take line after line."
+      },
+      {
+       "at": 3,
+       "card": "10 + 20 + 15",
+       "say": "And add up the prices."
+      },
+      {
+       "at": 4,
+       "card": "45",
+       "say": "At the end the door closes by itself. Nobody can forget it."
+      }
+     ]
+    }
+   }
+  ],
+  "writing-files": [
+   {
+    "pick": {
+     "q": "You open your diary with \"w\". What happens to the old pages?",
+     "options": [
+      "They stay",
+      "They are gone"
+     ],
+     "right": 1,
+     "yes": "Yes, at once! With \"a\" you write at the end.",
+     "no": "w stands for write, from the start."
+    }
+   }
+  ],
+  "file-exceptions": [
+   {
+    "pick": {
+     "q": "The file is not there. Should your program just stop?",
+     "options": [
+      "Yes",
+      "No, say it and offer something"
+     ],
+     "right": 1,
+     "yes": "Yes. FileNotFoundError is easy to catch.",
+     "no": "What does the user see then?"
+    }
+   }
+  ]
+ }
+}

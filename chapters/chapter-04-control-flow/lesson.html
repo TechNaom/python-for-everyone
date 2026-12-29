@@ -57,6 +57,9 @@
   <div class="subtopic" id="simple-if">
     <span class="subtopic-label">Sub-topic 1 of 4</span>
     <h2>1. Simple if</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "What tells Python which lines belong to the if?", "options": ["The space at the front", "The colour"], "right": 0, "yes": "Yes. Four spaces in, and it belongs to it.", "no": "Colours are only in your editor."}</script></div>
+<!-- /moving pictures -->
     <p>
       An <code>if</code> statement checks a condition. If it's
       <code>True</code>, the indented block underneath runs. If it's
@@ -133,6 +136,9 @@ print("Thanks for shopping with us.")</textarea>
   <div class="subtopic" id="if-else">
     <span class="subtopic-label">Sub-topic 2 of 4</span>
     <h2>2. if-else</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "if it rains: umbrella, else: hat. It rains. What do you take?", "options": ["Umbrella", "Hat", "Both"], "right": 0, "yes": "Yes. Always exactly one of the two.", "no": "With else there is never both."}</script></div>
+<!-- /moving pictures -->
     <p>
       Often you want to do one thing OR another &mdash; never both, never
       neither. <code>else</code> catches every case the <code>if</code>
@@ -194,6 +200,9 @@ else:
   <div class="subtopic" id="elif">
     <span class="subtopic-label">Sub-topic 3 of 4</span>
     <h2>3. elif — checking more than two possibilities</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Only one door opens", "stops": [{"art": "person", "name": "75 points", "col": 0, "lane": 0}, {"art": "question", "name": "90 or more?", "col": 1, "lane": 0}, {"art": "question", "name": "70 or more?", "col": 2, "lane": 0}, {"art": "question", "name": "50 or more?", "col": 3, "lane": 0}, {"art": "star", "name": "A", "col": 1, "lane": 1}, {"art": "trophy", "name": "B", "col": 2, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [1, 4], [2, 5]], "steps": [{"at": 0, "card": "75", "say": "You have 75 points."}, {"at": 1, "card": "75", "say": "90 or more? No. So on to the next question."}, {"at": 2, "card": "75", "say": "70 or more? Yes!"}, {"at": 5, "card": "B", "say": "You get a B."}, {"at": null, "card": "", "say": "The question after that is not even asked any more.", "lit": [3]}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <p>
       Real decisions often have more than two outcomes. <code>elif</code>
       (short for "else if") lets you check condition after condition, in
@@ -352,6 +361,17 @@ Order confirmed.</code></pre>
       <li>Nested <code>if</code> statements handle decisions that only make sense after an outer condition is already true.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.python.org/3/tutorial/controlflow.html">More Control Flow Tools</a> <span>Python</span><br>if, elif and else, with examples.</li>
+    <li><a href="https://peps.python.org/pep-0008/">PEP 8: Style Guide for Python Code</a> <span>Python</span><br>Four spaces, and why.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../chapter-03-operators/lesson.html">&larr; Chapter 3</a>

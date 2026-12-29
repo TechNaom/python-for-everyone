@@ -358,6 +358,9 @@ print(sorted(results))</textarea>
   <div class="subtopic" id="the-gil">
     <span class="subtopic-label">Sub-topic 3 of 8</span>
     <h2>3. The GIL</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Your program waits for ten web pages. Do threads help?", "options": ["Yes, waiting works well together", "No, never"], "right": 0, "yes": "Yes. For heavy maths they hardly help, because only one may work at a time.", "no": "Can you wait for two buses at once?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -447,6 +450,9 @@ Thread B: [ barely runs at all -- A rarely lets go of the GIL long enough ]</cod
   <div class="subtopic" id="race-conditions">
     <span class="subtopic-label">Sub-topic 4 of 8</span>
     <h2>4. Race conditions</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Two threads, one box", "stops": [{"art": "robot", "name": "Thread A", "col": 0, "lane": 0}, {"art": "robot", "name": "Thread B", "col": 0, "lane": 1}, {"art": "box", "name": "count = 5", "col": 1, "lane": 0}, {"art": "no", "name": "6, not 7!", "col": 2, "lane": 0}], "links": [[0, 2], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "Read: 5", "say": "A reads the number: 5."}, {"at": null, "card": "", "say": "In the same moment B reads it too: 5.", "lit": [1, 2]}, {"at": 2, "card": "5 + 1 = 6", "say": "A writes 6."}, {"at": null, "card": "", "say": "B also works out 5 + 1 and writes 6.", "lit": [1, 2]}, {"at": 3, "card": "6", "say": "Two times one more, and still only 6. One got lost."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -563,6 +569,9 @@ print(f"Expected 8000, got {counter} (a lower, inconsistent number -- lost updat
   <div class="subtopic" id="threading-lock">
     <span class="subtopic-label">Sub-topic 5 of 8</span>
     <h2>5. <code>threading.Lock</code></h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "One toilet, two people. What helps?", "options": ["Be quicker", "A lock"], "right": 1, "yes": "Yes. with lock: only one is inside, the other one waits.", "no": "And if both are quick?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -1115,6 +1124,17 @@ print(results)</textarea>
       <li>Concurrent downloads, concurrent API calls, and parallel file processing are the most common real-world reasons to reach for threading, all of them I/O-bound.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.python.org/3/library/threading.html">threading: Thread-based parallelism</a> <span>Python</span><br>Threads and locks.</li>
+    <li><a href="https://docs.python.org/3/library/concurrent.futures.html">concurrent.futures: Launching parallel tasks</a> <span>Python</span><br>The easier way, with a pool.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

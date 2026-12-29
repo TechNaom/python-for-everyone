@@ -1,0 +1,122 @@
+{
+ "page": "chapters/chapter-02-variables-data-types/lesson.html",
+ "after": {
+  "conversion": [
+   {
+    "flow": {
+     "title": "The number that is no number",
+     "stops": [
+      {
+       "art": "person",
+       "name": "You type 5",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "page",
+       "name": "\"5\" is text",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "no",
+       "name": "\"5\" + \"5\" = \"55\"",
+       "col": 2,
+       "lane": 1
+      },
+      {
+       "art": "gear",
+       "name": "int()",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "yes",
+       "name": "5 + 5 = 10",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       3,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "5",
+       "say": "You type 5."
+      },
+      {
+       "at": 1,
+       "card": "\"5\"",
+       "say": "But input() always gives text. The quotes show it."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "Text plus text is only stuck together: \"55\".",
+       "lit": [
+        1,
+        2
+       ]
+      },
+      {
+       "at": 3,
+       "card": "5",
+       "say": "So send it through int(). It makes a real number out of it."
+      },
+      {
+       "at": 4,
+       "card": "10",
+       "say": "Now 5 + 5 is 10."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "naming": [
+   {
+    "pick": {
+     "q": "Which name do you still understand in a month?",
+     "options": [
+      "x2",
+      "price_of_tea"
+     ],
+     "right": 1,
+     "yes": "Yes. A good name saves you a comment.",
+     "no": "What was x2 again?"
+    }
+   }
+  ],
+  "auto-types": [
+   {
+    "pick": {
+     "q": "x = 7, and then x = \"seven\". Does Python allow that?",
+     "options": [
+      "Yes",
+      "No"
+     ],
+     "right": 0,
+     "yes": "Yes. Python looks at the thing, not at the box.",
+     "no": "In some languages no. Python is more relaxed."
+    }
+   }
+  ]
+ }
+}

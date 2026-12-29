@@ -1,0 +1,129 @@
+{
+ "page": "chapters/chapter-31-professional-python/lesson.html",
+ "after": {
+  "virtual-environments": [
+   {
+    "flow": {
+     "title": "Each project has its own cupboard",
+     "stops": [
+      {
+       "art": "house",
+       "name": "Your computer",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "box",
+       "name": "Project A",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "box",
+       "name": "Project B",
+       "col": 1,
+       "lane": 1
+      },
+      {
+       "art": "star",
+       "name": "pandas 2",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "star",
+       "name": "pandas 3",
+       "col": 2,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       3
+      ],
+      [
+       2,
+       4
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Two projects",
+       "say": "You have two projects on one computer."
+      },
+      {
+       "at": 1,
+       "card": "python -m venv",
+       "say": "Project A gets its own cupboard."
+      },
+      {
+       "at": 3,
+       "card": "pandas 2",
+       "say": "In it lies pandas 2."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "Project B has another one, with pandas 3.",
+       "lit": [
+        0,
+        2,
+        4
+       ]
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "They never get in each other's way.",
+       "lit": [
+        1,
+        2,
+        3,
+        4
+       ]
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "logging": [
+   {
+    "pick": {
+     "q": "At night something breaks. Which helps you more in the morning?",
+     "options": [
+      "print(\"here\")",
+      "A log with time and level"
+     ],
+     "right": 1,
+     "yes": "Yes. When, how bad, and what happened.",
+     "no": "Where is here?"
+    }
+   }
+  ],
+  "argparse": [
+   {
+    "pick": {
+     "q": "Somebody types: tool --help. What should come?",
+     "options": [
+      "Nothing",
+      "A short guide"
+     ],
+     "right": 1,
+     "yes": "Yes. argparse writes it for you.",
+     "no": "How should they know what it can do?"
+    }
+   }
+  ]
+ }
+}

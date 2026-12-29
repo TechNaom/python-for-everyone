@@ -295,6 +295,9 @@ git pull origin main
   <div class="subtopic" id="forking-vs-cloning">
     <span class="subtopic-label">Sub-topic 2 of 6</span>
     <h2>2. Forking vs. cloning</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "You want to help a strange project, but you may not write there. What do you do first?", "options": ["Fork", "Send a letter"], "right": 0, "yes": "Yes. A copy of your own on GitHub. Then you clone that one.", "no": "It would work, but slowly."}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -471,6 +474,9 @@ To /path/to/my-fork-remote.git
   <div class="subtopic" id="pull-requests">
     <span class="subtopic-label">Sub-topic 3 of 6</span>
     <h2>3. Pull requests</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "The way of your change to the others", "stops": [{"art": "person", "name": "You", "col": 0, "lane": 0}, {"art": "star", "name": "Your branch", "col": 1, "lane": 0}, {"art": "mail", "name": "Pull request", "col": 2, "lane": 0}, {"art": "person", "name": "Somebody reads", "col": 3, "lane": 0}, {"art": "house", "name": "main", "col": 3, "lane": 1}, {"art": "gear", "name": "Improve", "col": 2, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4], [3, 5], [5, 2]], "steps": [{"at": 0, "card": "Tea costs 12", "say": "You want to change the price."}, {"at": 1, "card": "Tea costs 12", "say": "You do it on your own branch."}, {"at": 2, "card": "\"Please look\"", "say": "A pull request says: please look at this."}, {"at": 3, "card": "\"And the test?\"", "say": "Somebody reads it. The test is missing!"}, {"at": 5, "card": "+ a test", "say": "You add it."}, {"at": 2, "card": "+ a test", "say": "The same pull request, now better."}, {"at": 3, "card": "Looks good", "say": "Yes."}, {"at": 4, "card": "Tea costs 12", "say": "And now it is in main, for everybody."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -630,6 +636,9 @@ branch 'add-shopping-list' set up to track 'origin/add-shopping-list'.</code></p
   <div class="subtopic" id="code-review">
     <span class="subtopic-label">Sub-topic 4 of 6</span>
     <h2>4. Code review</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "Which comment helps more?", "options": ["\"Bad.\"", "\"What happens with an empty list?\""], "right": 1, "yes": "Yes. A kind question about the code, not about the person.", "no": "And what should they do now?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -1025,6 +1034,17 @@ Specifically check for: (1) the mutable default argument gotcha, (2) whether the
       <li>The full real-world loop &mdash; issue, fork/branch, push, PR, review, revise, merge, sync &mdash; is just this chapter's tools used in the right order; it's how virtually all real collaboration, open-source or private, actually happens.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.github.com/en/get-started/using-github/github-flow">GitHub flow</a> <span>GitHub</span><br>The way of a change.</li>
+    <li><a href="https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/reviewing-changes-in-pull-requests/about-pull-request-reviews">About pull request reviews</a> <span>GitHub</span><br>How a review works.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

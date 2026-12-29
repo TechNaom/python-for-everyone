@@ -1,0 +1,116 @@
+{
+ "page": "chapters/chapter-20-multithreading/lesson.html",
+ "after": {
+  "race-conditions": [
+   {
+    "flow": {
+     "title": "Two threads, one box",
+     "stops": [
+      {
+       "art": "robot",
+       "name": "Thread A",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "robot",
+       "name": "Thread B",
+       "col": 0,
+       "lane": 1
+      },
+      {
+       "art": "box",
+       "name": "count = 5",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "no",
+       "name": "6, not 7!",
+       "col": 2,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       2
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Read: 5",
+       "say": "A reads the number: 5."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "In the same moment B reads it too: 5.",
+       "lit": [
+        1,
+        2
+       ]
+      },
+      {
+       "at": 2,
+       "card": "5 + 1 = 6",
+       "say": "A writes 6."
+      },
+      {
+       "at": null,
+       "card": "",
+       "say": "B also works out 5 + 1 and writes 6.",
+       "lit": [
+        1,
+        2
+       ]
+      },
+      {
+       "at": 3,
+       "card": "6",
+       "say": "Two times one more, and still only 6. One got lost."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "threading-lock": [
+   {
+    "pick": {
+     "q": "One toilet, two people. What helps?",
+     "options": [
+      "Be quicker",
+      "A lock"
+     ],
+     "right": 1,
+     "yes": "Yes. with lock: only one is inside, the other one waits.",
+     "no": "And if both are quick?"
+    }
+   }
+  ],
+  "the-gil": [
+   {
+    "pick": {
+     "q": "Your program waits for ten web pages. Do threads help?",
+     "options": [
+      "Yes, waiting works well together",
+      "No, never"
+     ],
+     "right": 0,
+     "yes": "Yes. For heavy maths they hardly help, because only one may work at a time.",
+     "no": "Can you wait for two buses at once?"
+    }
+   }
+  ]
+ }
+}

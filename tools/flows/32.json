@@ -1,0 +1,127 @@
+{
+ "page": "chapters/chapter-32-capstone-projects/lesson.html",
+ "after": {
+  "scoping-a-capstone": [
+   {
+    "flow": {
+     "title": "From a big wish to a small first version",
+     "stops": [
+      {
+       "art": "cloud",
+       "name": "A big wish",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "star",
+       "name": "The smallest part",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "Build it",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "person",
+       "name": "Show somebody",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "bulb",
+       "name": "The next part",
+       "col": 2,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       4,
+       2
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "An app for everything",
+       "say": "You want to build an app for everything."
+      },
+      {
+       "at": 1,
+       "card": "Only: write down costs",
+       "say": "What is the smallest part that already helps somebody?"
+      },
+      {
+       "at": 2,
+       "card": "Version 1",
+       "say": "Build only that, but build it well."
+      },
+      {
+       "at": 3,
+       "card": "Version 1",
+       "say": "Show it to a real person."
+      },
+      {
+       "at": 4,
+       "card": "\"A sum, please!\"",
+       "say": "They tell you what is missing."
+      },
+      {
+       "at": 2,
+       "card": "Version 2",
+       "say": "So you build the next part. Small, and always finished."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "writing-the-readme": [
+   {
+    "pick": {
+     "q": "Somebody has 30 seconds for your project. What should stand at the top?",
+     "options": [
+      "How to install it",
+      "What it does, with a picture"
+     ],
+     "right": 1,
+     "yes": "Yes. First why, then how.",
+     "no": "Do they already want to have it?"
+    }
+   }
+  ],
+  "picking-a-capstone": [
+   {
+    "pick": {
+     "q": "Five projects half done, or one completely done?",
+     "options": [
+      "Five halves",
+      "One, done"
+     ],
+     "right": 1,
+     "yes": "Yes. One done project tells more about you.",
+     "no": "What do you show?"
+    }
+   }
+  ]
+ }
+}

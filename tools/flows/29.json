@@ -1,0 +1,147 @@
+{
+ "page": "chapters/chapter-29-github-collaboration/lesson.html",
+ "after": {
+  "pull-requests": [
+   {
+    "flow": {
+     "title": "The way of your change to the others",
+     "stops": [
+      {
+       "art": "person",
+       "name": "You",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "star",
+       "name": "Your branch",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "mail",
+       "name": "Pull request",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "person",
+       "name": "Somebody reads",
+       "col": 3,
+       "lane": 0
+      },
+      {
+       "art": "house",
+       "name": "main",
+       "col": 3,
+       "lane": 1
+      },
+      {
+       "art": "gear",
+       "name": "Improve",
+       "col": 2,
+       "lane": 1
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ],
+      [
+       3,
+       4
+      ],
+      [
+       3,
+       5
+      ],
+      [
+       5,
+       2
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Tea costs 12",
+       "say": "You want to change the price."
+      },
+      {
+       "at": 1,
+       "card": "Tea costs 12",
+       "say": "You do it on your own branch."
+      },
+      {
+       "at": 2,
+       "card": "\"Please look\"",
+       "say": "A pull request says: please look at this."
+      },
+      {
+       "at": 3,
+       "card": "\"And the test?\"",
+       "say": "Somebody reads it. The test is missing!"
+      },
+      {
+       "at": 5,
+       "card": "+ a test",
+       "say": "You add it."
+      },
+      {
+       "at": 2,
+       "card": "+ a test",
+       "say": "The same pull request, now better."
+      },
+      {
+       "at": 3,
+       "card": "Looks good",
+       "say": "Yes."
+      },
+      {
+       "at": 4,
+       "card": "Tea costs 12",
+       "say": "And now it is in main, for everybody."
+      }
+     ],
+     "tall": true
+    }
+   }
+  ],
+  "forking-vs-cloning": [
+   {
+    "pick": {
+     "q": "You want to help a strange project, but you may not write there. What do you do first?",
+     "options": [
+      "Fork",
+      "Send a letter"
+     ],
+     "right": 0,
+     "yes": "Yes. A copy of your own on GitHub. Then you clone that one.",
+     "no": "It would work, but slowly."
+    }
+   }
+  ],
+  "code-review": [
+   {
+    "pick": {
+     "q": "Which comment helps more?",
+     "options": [
+      "\"Bad.\"",
+      "\"What happens with an empty list?\""
+     ],
+     "right": 1,
+     "yes": "Yes. A kind question about the code, not about the person.",
+     "no": "And what should they do now?"
+    }
+   }
+  ]
+ }
+}

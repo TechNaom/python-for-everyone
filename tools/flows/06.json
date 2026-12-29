@@ -1,0 +1,102 @@
+{
+ "page": "chapters/chapter-06-strings-deep-dive/lesson.html",
+ "after": {
+  "indexing-slicing": [
+   {
+    "flow": {
+     "title": "Cut a piece out of a word",
+     "stops": [
+      {
+       "art": "page",
+       "name": "P y t h o n",
+       "col": 0,
+       "lane": 0
+      },
+      {
+       "art": "star",
+       "name": "Numbers from 0",
+       "col": 1,
+       "lane": 0
+      },
+      {
+       "art": "gear",
+       "name": "word[0:2]",
+       "col": 2,
+       "lane": 0
+      },
+      {
+       "art": "cup",
+       "name": "\"Py\"",
+       "col": 3,
+       "lane": 0
+      }
+     ],
+     "links": [
+      [
+       0,
+       1
+      ],
+      [
+       1,
+       2
+      ],
+      [
+       2,
+       3
+      ]
+     ],
+     "steps": [
+      {
+       "at": 0,
+       "card": "Python",
+       "say": "A word is a row of letters."
+      },
+      {
+       "at": 1,
+       "card": "P0 y1 t2 h3 o4 n5",
+       "say": "Every letter has a number, and the first one is 0."
+      },
+      {
+       "at": 2,
+       "card": "From 0 up to 2",
+       "say": "Cut from 0 to 2. The 2 is not in it any more!"
+      },
+      {
+       "at": 3,
+       "card": "Py",
+       "say": "That leaves \"Py\"."
+      }
+     ]
+    }
+   }
+  ],
+  "immutability": [
+   {
+    "pick": {
+     "q": "name = \"asha\". Then only: name.upper(). What is in name now?",
+     "options": [
+      "ASHA",
+      "asha"
+     ],
+     "right": 1,
+     "yes": "Yes. A word never changes. You get a new one, and you have to keep it.",
+     "no": "Did you put the new one anywhere?"
+    }
+   }
+  ],
+  "string-methods": [
+   {
+    "pick": {
+     "q": "Somebody types \"  Asha  \" with spaces. What helps?",
+     "options": [
+      ".strip()",
+      ".upper()"
+     ],
+     "right": 0,
+     "yes": "Yes. It cuts off the edge.",
+     "no": "That would make it louder, not cleaner."
+    }
+   }
+  ]
+ }
+}

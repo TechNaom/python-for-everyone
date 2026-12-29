@@ -67,6 +67,9 @@
   <div class="subtopic" id="what-is-api">
     <span class="subtopic-label">Sub-topic 1 of 7</span>
     <h2>1. What an API is, and why JSON</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "In a restaurant: do you go into the kitchen yourself?", "options": ["Yes", "No, there is a waiter"], "right": 1, "yes": "Yes. An API is the waiter between two programs.", "no": "The cook would be surprised!"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -544,6 +547,9 @@ print(f"Total likes: {total_likes}")</textarea>
   <div class="subtopic" id="error-handling">
     <span class="subtopic-label">Sub-topic 4 of 7</span>
     <h2>4. Handling bad responses &amp; missing keys</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "The server answers with 404. What does it mean?", "options": ["All fine", "Not found"], "right": 1, "yes": "Yes. Always look at the number before you use the answer.", "no": "Did you ever see that on a web page?"}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -1043,6 +1049,9 @@ else:
   <div class="subtopic" id="pipeline">
     <span class="subtopic-label">Sub-topic 7 of 7</span>
     <h2>7. The fetch-parse-format pipeline</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Ask another program", "stops": [{"art": "computer", "name": "Your program", "col": 0, "lane": 0}, {"art": "mail", "name": "A question", "col": 1, "lane": 0}, {"art": "cloud", "name": "The weather server", "col": 2, "lane": 0}, {"art": "page", "name": "JSON text", "col": 3, "lane": 0}, {"art": "book", "name": "A dictionary", "col": 3, "lane": 1}, {"art": "cup", "name": "\"31 degrees\"", "col": 2, "lane": 1}], "links": [[0, 1], [1, 2], [2, 3], [3, 4], [4, 5]], "steps": [{"at": 0, "card": "Weather in Pune?", "say": "You want to know the weather."}, {"at": 1, "card": "?city=Pune", "say": "requests.get() sends the question."}, {"at": 2, "card": "?city=Pune", "say": "The server looks it up."}, {"at": 3, "card": "{\"temp\": 31}", "say": "Back comes text in the form of JSON. First look: is the status 200?"}, {"at": 4, "card": "data[\"temp\"]", "say": "Python makes a dictionary out of it. That one you know already."}, {"at": 5, "card": "31 degrees", "say": "And you show only what the person wants to see."}], "tall": true}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -1206,6 +1215,17 @@ print(format_weather(city, temp_f, condition))</textarea>
       <li>The fetch &rarr; parse &rarr; format pipeline is the repeatable shape behind almost every real program that consumes an API.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://requests.readthedocs.io/en/latest/user/quickstart/">Requests: Quickstart</a> <span>Requests</span><br>The first requests.</li>
+    <li><a href="https://docs.python.org/3/library/json.html">json: JSON encoder and decoder</a> <span>Python</span><br>From JSON to Python and back.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>

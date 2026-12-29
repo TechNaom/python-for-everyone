@@ -64,6 +64,9 @@
   <div class="subtopic" id="what-is-regex">
     <span class="subtopic-label">Sub-topic 1 of 7</span>
     <h2>1. What a regular expression is</h2>
+<!-- moving pictures -->
+<figure class="flow"><script type="application/json">{"title": "Find a phone number without knowing it", "stops": [{"art": "page", "name": "A long text", "col": 0, "lane": 0}, {"art": "star", "name": "The pattern", "col": 1, "lane": 0}, {"art": "gear", "name": "re.search()", "col": 2, "lane": 0}, {"art": "phone", "name": "Found", "col": 3, "lane": 0}], "links": [[0, 1], [1, 2], [2, 3]], "steps": [{"at": 0, "card": "Call me: 555-0142!", "say": "Somewhere in this text is a phone number. You don't know which."}, {"at": 1, "card": "\\d{3}-\\d{4}", "say": "But you know what it looks like: three digits, a line, four digits."}, {"at": 2, "card": "\\d{3}-\\d{4}", "say": "Python goes along the text and compares."}, {"at": 3, "card": "555-0142", "say": "There it is!"}]}</script></figure>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -347,6 +350,9 @@ print(f"Found {len(skus)} SKUs")</textarea>
   <div class="subtopic" id="pattern-vocabulary">
     <span class="subtopic-label">Sub-topic 3 of 7</span>
     <h2>3. Character classes, quantifiers &amp; anchors</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "What does \\d+ find in \"room 12\"?", "options": ["12", "1"], "right": 0, "yes": "Yes. \\d is a digit, and + means: one or more.", "no": "The plus wants as many as it can get."}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -915,6 +921,9 @@ for sentence in sentences:
   <div class="subtopic" id="gotchas">
     <span class="subtopic-label">Sub-topic 7 of 7</span>
     <h2>7. Gotchas: greedy matching, raw strings &amp; flags</h2>
+<!-- moving pictures -->
+<div class="pick"><script type="application/json">{"q": "\"<b>one<\/b> and <b>two<\/b>\" with <b>.*<\/b>: what does it take?", "options": ["Only the first", "Everything up to the last <\/b>"], "right": 1, "yes": "Yes, .* is greedy. With .*? it stops early.", "no": "A star wants as much as possible."}</script></div>
+<!-- /moving pictures -->
     <div class="lesson-stack">
       <div class="lesson-pill">At a glance</div>
       <ul class="lesson-bullets">
@@ -1167,6 +1176,17 @@ print(admin_matches)</textarea>
       <li>Greedy quantifiers match as much as possible (use <code>*?</code>/<code>+?</code> for the opposite); always write patterns as raw strings (<code>r"..."</code>); <code>re.IGNORECASE</code> and <code>re.MULTILINE</code> change matching behavior when needed.</li>
     </ul>
   </div>
+
+<!-- sources -->
+<section class="sources" id="sources">
+  <h2>Where this comes from</h2>
+  <p>Original papers and official guides. Read one when you want to know more.</p>
+  <ul>
+    <li><a href="https://docs.python.org/3/howto/regex.html">Regular expression guide</a> <span>Python</span><br>A gentle introduction.</li>
+    <li><a href="https://docs.python.org/3/library/re.html">re: Regular expression operations</a> <span>Python</span><br>Every sign of the little language.</li>
+  </ul>
+</section>
+<!-- /sources -->
 
   <div class="chapter-nav">
     <a href="../../index.html">&larr; All Chapters</a>
